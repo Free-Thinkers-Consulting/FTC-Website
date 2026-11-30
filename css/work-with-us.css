@@ -1,5 +1,5 @@
 /* ============================================================
-   /work-with-us/ only. Loads after styles.css and reuses its
+   /work-with-us/ and /membership/ only. Loads after styles.css and reuses its
    tokens and components (.btn, .section, .cta-band).
    ============================================================ */
 
@@ -43,6 +43,9 @@
 .wwu-list li + li { margin-top: 12px; }
 .wwu-list li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--purple-text); font-weight: 700; }
 
+/* Text links inside bullets and answers */
+.wwu-list a, .wwu-faq details a { text-decoration: underline; text-underline-offset: 3px; }
+
 /* Enterprise: one wide card so it reads as a different kind of offer */
 .wwu-ent-card {
   display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; scroll-margin-top: 112px;
@@ -73,10 +76,14 @@
 .wwu-faq summary:hover { color: #C4B5FD; }
 .wwu-faq details p { margin: 0; padding: 0 44px 24px 4px; color: var(--text-2); }
 
+/* Membership page */
+.wwu-page .step .eyebrow { margin-bottom: 12px; color: var(--purple-text); }
+.wwu-page .section.soft .step { background: var(--surface-2); border-color: var(--border-hi); }
+
 .wwu-cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 24px; }
 
 /* Keyboard focus */
-.wwu-page .btn:focus-visible, .wwu-faq summary:focus-visible { outline: 3px solid #C4B5FD; outline-offset: 4px; }
+.wwu-page .btn:focus-visible, .wwu-list a:focus-visible, .wwu-faq details a:focus-visible, .wwu-faq summary:focus-visible { outline: 3px solid #C4B5FD; outline-offset: 4px; }
 
 @media (max-width: 1100px) {
   .wwu-levels { display: block; }
