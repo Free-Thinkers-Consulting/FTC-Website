@@ -58,6 +58,10 @@
 .wwu-ent-card .wwu-list li { font-size: 1.1rem; }
 .wwu-ent-card .wwu-list li + li { margin-top: 16px; }
 
+/* Short left side (price and button only): sit the bullets right beside it */
+.wwu-ent-card.is-compact { grid-template-columns: auto 1fr; gap: 48px; max-width: 800px; }
+.wwu-ent-card.is-compact .wwu-list { padding-left: 48px; border-left: 1px solid var(--border-hi); }
+
 /* Placeholder text that still needs a real value */
 .wwu-todo { color: #FBBF24; border-bottom: 1px dashed #FBBF24; overflow-wrap: anywhere; }
 .wwu-todo-line { margin: 12px 0 0; text-align: center; font-size: .84rem; line-height: 1.4; }
@@ -98,7 +102,9 @@
 }
 @media (max-width: 760px) {
   .wwu-level.is-dwy { grid-template-columns: 1fr; }
-  .wwu-ent-card { grid-template-columns: 1fr; gap: 32px; padding: 32px 26px; }
+  .wwu-ent-card, .wwu-ent-card.is-compact { grid-template-columns: 1fr; gap: 32px; padding: 32px 26px; }
+  .wwu-ent-card.is-compact { gap: 26px; }
+  .wwu-ent-card.is-compact .wwu-list { padding: 26px 0 0; border-left: 0; border-top: 1px solid var(--border-hi); }
 }
 @media (max-width: 480px) {
   .wwu-page .page-hero { padding: 56px 0 48px; }
