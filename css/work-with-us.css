@@ -77,6 +77,8 @@
 .wwu-faq details p { margin: 0; padding: 0 44px 24px 4px; color: var(--text-2); }
 
 /* Membership page */
+.wwu-page .section-title:has(+ .section-sub) { margin-bottom: 16px; }
+.wwu-page .section-sub { max-width: 680px; margin: 0 auto 44px; color: var(--text-2); }
 .wwu-page .step .eyebrow { margin-bottom: 12px; color: var(--purple-text); }
 .wwu-page .section.soft .step { background: var(--surface-2); border-color: var(--border-hi); }
 
