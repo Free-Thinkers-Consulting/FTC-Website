@@ -42,7 +42,7 @@ def grab(pattern):
 
 HEADER = grab(r'  <header class="site-header".*?</header>').replace('src="/assets/image.png"', 'src="/assets/Freethinker-Logo.webp"', 1)
 FOOTER = grab(r'  <footer class="site-footer">.*?</footer>')
-GTAG = grab(r'  <!-- Google tag \(gtag.js\) -->.*?</script>\s*<script>.*?</script>')
+GTAG = grab(r'  <!-- Google tag \(gtag.js\) -->.*?</script>\s*<script>.*?</script>\s*<script src="/js/meta-pixel.js" async></script>')
 NAV_SCRIPT = grab(r'  <script>\s*\(function \(\) \{\s*document.getElementById\("year"\).*?</script>')
 
 
