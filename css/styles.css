@@ -578,8 +578,8 @@ header, section, footer, .container { position: relative; z-index: 1; }
 @media (max-width: 1000px) {
   .main-nav {
     display: none; position: absolute; top: 92px; left: 0; right: 0;
-    flex-direction: column; align-items: stretch; gap: 0; background: rgba(11,11,20,.97);
-    backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 12px 0 24px;
+    flex-direction: column; align-items: stretch; gap: 0; background: var(--bg);
+    border-bottom: 1px solid var(--border); padding: 12px 0 24px;
     max-height: calc(100vh - 92px); max-height: calc(100dvh - 92px);
     overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
   }
