@@ -8,3 +8,6 @@
 /coming-soon       /              301
 /testimonial-template-page  /     301
 
+# Products not built yet (pages removed)
+/data-quality/*            /products/  302
+/change-impact-analyzer/*  /products/  302
