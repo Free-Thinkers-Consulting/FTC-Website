@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script src="/js/meta-pixel.js" async></script>
-<title>The Salesforce Org Health Score | Free Thinkers Consulting</title>
-<meta name="description" content="Grade your Salesforce org in 3 minutes. 20 blunt questions from the audit we run on enterprise orgs. No login required." />
+<title>The CRM Health Score | Free Thinkers Consulting</title>
+<meta name="description" content="Grade your CRM in 3 minutes. 20 blunt questions from the audit we run on enterprise orgs. No login required." />
 <meta name="robots" content="noindex, nofollow" />
 
 <link rel="canonical" href="https://freethinkersconsulting.com/scorecard/" />
@@ -17,17 +17,17 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Free Thinkers Consulting" />
 <meta property="og:url" content="https://freethinkersconsulting.com/scorecard/" />
-<meta property="og:title" content="How healthy is your Salesforce org, really?" />
-<meta property="og:description" content="Grade your Salesforce org in 3 minutes. 20 blunt questions from the audit we run on enterprise orgs. Get a score out of 100, a verdict, and the one risk to fix first." />
+<meta property="og:title" content="How healthy is your CRM, really?" />
+<meta property="og:description" content="Grade your CRM in 3 minutes. 20 blunt questions from the audit we run on enterprise orgs. Get a score out of 100, a verdict, and the one risk to fix first." />
 <meta property="og:image" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
 <meta property="og:image:secure_url" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
 <meta property="og:image:width" content="2400" />
 <meta property="og:image:height" content="1260" />
 <meta property="og:image:type" content="image/png" />
-<meta property="og:image:alt" content="Free Thinkers Consulting, Salesforce Solutions" />
+<meta property="og:image:alt" content="Free Thinkers Consulting" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="How healthy is your Salesforce org, really?" />
-<meta name="twitter:description" content="Grade your Salesforce org in 3 minutes. 20 blunt questions from the audit we run on enterprise orgs." />
+<meta name="twitter:title" content="How healthy is your CRM, really?" />
+<meta name="twitter:description" content="Grade your CRM in 3 minutes. 20 blunt questions from the audit we run on enterprise orgs." />
 <meta name="twitter:image" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
 
 <!-- ============================================================
@@ -339,23 +339,23 @@ footer{
 <div class="topbar">
   <div class="wrap">
     <span class="brand"><b>Free Thinkers</b> Consulting</span>
-    <span class="doc-tag">Org Health Report</span>
+    <span class="doc-tag">CRM Health Report</span>
   </div>
 </div>
 
 <!-- ============ INTRO ============ -->
 <section class="screen active" id="s-intro">
   <div class="wrap">
-    <p class="kicker">Free · 3 minutes · No Salesforce login needed</p>
-    <h1>How healthy is your Salesforce org, really?</h1>
+    <p class="kicker">Free · 3 minutes · No CRM login needed</p>
+    <h1>How healthy is your CRM, really?</h1>
     <p class="lede">20 blunt questions pulled straight from the audit we run on enterprise orgs. Answer honestly and get a <b>score out of 100</b>, a verdict, and the one risk you should fix first. No hype. That's the other guys.</p>
     <dl class="spec-list">
       <div class="spec"><dt>Questions</dt><dd>20</dd></div>
       <div class="spec"><dt>Time</dt><dd>~3 min</dd></div>
       <div class="spec"><dt>What you get</dt><dd>Score · verdict · top risk</dd></div>
-      <div class="spec"><dt>Sales pitch</dt><dd>Only if your org needs one</dd></div>
+      <div class="spec"><dt>Sales pitch</dt><dd>Only if your CRM needs one</dd></div>
     </dl>
-    <button class="btn" id="startBtn">Grade my org →</button>
+    <button class="btn" id="startBtn">Grade my CRM →</button>
     <p class="fineprint">Built from real audits, not a marketing checklist.</p>
   </div>
 </section>
@@ -394,7 +394,7 @@ footer{
         </div>
         <div class="lead-guard" data-theme="light"></div>
         <button class="btn block" type="submit" id="gateBtn">Show my score</button>
-        <p class="gate-fine">No spam, no drip campaign from hell. Occasional straight talk about running Salesforce without an agency. Unsubscribe anytime.</p>
+        <p class="gate-fine">No spam, no drip campaign from hell. Occasional straight talk about running your CRM without an agency. Unsubscribe anytime.</p>
       </form>
     </div>
   </div>
@@ -404,7 +404,7 @@ footer{
 <section class="screen" id="s-results">
   <div class="wrap">
     <div class="report-head">
-      <span>Org Health Report</span>
+      <span>CRM Health Report</span>
       <span id="rDate"></span>
     </div>
 
@@ -464,22 +464,12 @@ const CONFIG = {
     "revenue-leakage": {
       name: "Revenue Leakage Audit",
       url:  "/revenue-leakage-detector/",
-      pitch:"{link} surfaces the lost and at-risk revenue hiding in your Salesforce data — see where you're leaking before it costs you."
+      pitch:"{link} surfaces the lost and at-risk revenue hiding in your CRM data — see where you're leaking before it costs you."
     },
     "ai-readiness": {
       name: "AI Readiness",
       url:  "/ai-readiness/",
       pitch:"{link} checks whether your data, security, and processes are ready for AI — and hands you a roadmap to deploy it safely."
-    },
-    "data-quality": {
-      name: "Data Quality Intelligence Platform",
-      url:  "/data-quality/",
-      pitch:"{link} continuously scores and cleans your Salesforce data so your reports, automations, and AI can be trusted."
-    },
-    "change-impact": {
-      name: "Change Impact Analyzer",
-      url:  "/change-impact-analyzer/",
-      pitch:"{link} maps every dependency across flows, fields, and automations so you can ship changes without breaking production."
     },
     "quoting": {
       name: "Quoting & Proposal Engine",
@@ -487,8 +477,8 @@ const CONFIG = {
       pitch:"{link} generates accurate quotes and on-brand proposals straight from Salesforce."
     },
     "diy": {
-      name: "DIY Salesforce",
-      url:  "/products/#diy-salesforce",
+      name: "DIY CRM",
+      url:  "https://start.freethinkersconsulting.com",
       pitch:"{link} gives your team the templates, playbooks, and expert checkpoints to build the right way — without a full engagement."
     }
   }
@@ -504,34 +494,34 @@ const SECTIONS = ["Ownership","Data you can trust","Adoption","Technical debt & 
 /* Each option: [label, points]: 5 healthy → 0 broken */
 const QUESTIONS = [
  // Ownership
- {s:0,t:"Who owns Salesforce at your company day-to-day?",o:[
+ {s:0,t:"Who owns your CRM day-to-day?",o:[
    ["A dedicated admin whose main job this is",5],
    ["Someone doing it on top of their real job",3],
    ["An outside partner or agency",1],
    ["Honestly? Nobody",0]]},
- {s:0,t:"If that person disappeared tomorrow, could anyone else explain how your org works?",o:[
+ {s:0,t:"If that person disappeared tomorrow, could anyone else explain how your CRM works?",o:[
    ["Yes, it's documented",5],
    ["Mostly, with some digging",3],
    ["It's all in one person's head",1],
    ["No, and it scares me",0]]},
- {s:0,t:"Who originally built your Salesforce?",o:[
+ {s:0,t:"Who originally built your CRM?",o:[
    ["An experienced partner who still supports us",5],
    ["A partner who's long gone",1],
    ["We built it ourselves as we grew",1],
    ["I genuinely don't know",0]]},
- {s:0,t:"When did anyone last review what's built in your org vs. what you actually use?",o:[
+ {s:0,t:"When did anyone last review what's built in your CRM vs. what you actually use?",o:[
    ["Within the last year",5],
    ["1 to 3 years ago",3],
    ["Never",0],
    ["What do you mean by \u201creview\u201d?",0]]},
  // Data
- {s:1,t:"Can you pull an accurate pipeline or revenue report from Salesforce, right now?",o:[
+ {s:1,t:"Can you pull an accurate pipeline or revenue report from your CRM, right now?",o:[
    ["Yes, and leadership runs on it",5],
    ["Yes, but someone \u201ccleans it up\u201d in Excel first",1],
    ["We have reports; nobody trusts them",0],
-   ["We don't really use Salesforce reports",0]]},
- {s:1,t:"When a number in Salesforce contradicts someone's gut, which wins?",o:[
-   ["Salesforce. The data's trusted",5],
+   ["We don't really use CRM reports",0]]},
+ {s:1,t:"When a number in your CRM contradicts someone's gut, which wins?",o:[
+   ["The CRM. The data's trusted",5],
    ["Depends on the number",3],
    ["The gut, every time",0]]},
  {s:1,t:"How bad is your duplicate / junk data situation?",o:[
@@ -540,8 +530,8 @@ const QUESTIONS = [
    ["People search twice before creating anything",1],
    ["We've stopped noticing",0]]},
  {s:1,t:"Where does your customer-facing team's activity actually live?",o:[
-   ["Salesforce is the system of record, period",5],
-   ["Most of it lands in Salesforce eventually",3],
+   ["Our CRM is the system of record, period",5],
+   ["Most of it lands in our CRM eventually",3],
    ["Shadow spreadsheets everywhere",0]]},
  // Adoption
  {s:2,t:"Of the licenses you pay for, how many people actually log in weekly?",o:[
@@ -549,16 +539,16 @@ const QUESTIONS = [
    ["Most",3],
    ["Maybe half",1],
    ["No idea",0]]},
- {s:2,t:"When you rolled out Salesforce (or a big change), did anyone train the team?",o:[
+ {s:2,t:"When you rolled out your CRM (or a big change), did anyone train the team?",o:[
    ["Formal training plus ongoing enablement",5],
    ["One session at launch",3],
    ["\u201cHere's your login\u201d",0]]},
- {s:2,t:"Does your leadership team agree on what Salesforce is for?",o:[
+ {s:2,t:"Does your leadership team agree on what your CRM is for?",o:[
    ["Yes, there's a clear shared purpose",5],
    ["Roughly, with some friction",3],
    ["Leaders want different things from it",0],
    ["It's never been discussed",0]]},
- {s:2,t:"How do frontline users talk about Salesforce?",o:[
+ {s:2,t:"How do frontline users talk about your CRM?",o:[
    ["\u201cIt helps me sell / serve\u201d",5],
    ["Neutral. It's just there",3],
    ["\u201cData entry for management\u201d",1],
@@ -568,7 +558,7 @@ const QUESTIONS = [
    ["Days",5],
    ["Weeks",3],
    ["Months, or it joins a list that never shrinks",0]]},
- {s:3,t:"Do you know how many automations are running in your org, and what they all do?",o:[
+ {s:3,t:"Do you know how many automations are running in your CRM, and what they all do?",o:[
    ["Yes, documented",5],
    ["Someone probably knows",1],
    ["Nobody knows; we're afraid to touch them",0]]},
@@ -581,20 +571,20 @@ const QUESTIONS = [
    ["Probably not\u2026?",1],
    ["Almost certainly yes",0]]},
  // Money
- {s:4,t:"Do you know your total annual Salesforce spend, including licenses, add-ons, partners, and tools?",o:[
+ {s:4,t:"Do you know your total annual CRM spend, including licenses, add-ons, partners, and tools?",o:[
    ["To the dollar, and someone owns ROI on it",5],
    ["Roughly",3],
    ["No, and I'd rather not add it up",0]]},
- {s:4,t:"Have you bought Salesforce add-ons or apps that nobody uses today?",o:[
+ {s:4,t:"Have you bought CRM add-ons or apps that nobody uses today?",o:[
    ["No",5],
    ["One or two",3],
    ["Several. It's a graveyard",0]]},
- {s:4,t:"When you ask \u201ccan Salesforce do X for us?\u201d, what's the usual answer?",o:[
+ {s:4,t:"When you ask \u201ccan our CRM do X for us?\u201d, what's the usual answer?",o:[
    ["\u201cYes,\u201d and it ships",5],
    ["\u201cYes, but,\u201d then months and money",3],
    ["\u201cWe'd have to hire someone to find out\u201d",1],
    ["We've stopped asking",0]]},
- {s:4,t:"Gut check: is your Salesforce an asset or a tax?",o:[
+ {s:4,t:"Gut check: is your CRM an asset or a tax?",o:[
    ["An asset. It makes us money",5],
    ["Breakeven at best",3],
    ["A tax we're resigned to",1],
@@ -607,15 +597,15 @@ const FLAGS = {
        body:"If pipeline gets \u201ccleaned up\u201d in Excel before leadership sees it, decisions are being made on a version of reality that lives on one person's laptop. This is the failure that gets discovered at the worst possible moment: a board meeting, a fundraise, or a bad quarter."},
   15: {title:"People who left your company may still have access.",
        body:"Ex-employee logins are an open door to your customer data, and it's one of the first things a security review (or a lawyer) will ask about. It's also one of the fastest fixes on this entire list."},
-  16: {title:"You don't know what Salesforce actually costs you.",
+  16: {title:"You don't know what your CRM actually costs you.",
        body:"Licenses, add-ons, partners, and tools quietly stack up. Companies that finally add it up are routinely off by 30 to 50%, and unused spend is the easiest money you'll ever claw back."}
 };
 
 const VERDICTS = [
  {min:80,label:"Running clean",color:"var(--green)",
-  copy:"Rare air. Your org is an <b>asset</b>, not a tax. The risk now isn't what's broken. It's drift: orgs like yours quietly degrade as people, processes, and priorities change. Protect the score.",
+  copy:"Rare air. Your CRM is an <b>asset</b>, not a tax. The risk now isn't what's broken. It's drift: CRMs like yours quietly degrade as people, processes, and priorities change. Protect the score.",
   ctaHead:"Keep it this way.",
-  ctaBody:"Most orgs don't stay at this score without someone watching. When you're ready for a second set of eyes, or a plan to keep it clean as you scale, we should talk.",
+  ctaBody:"Most CRMs don't stay at this score without someone watching. When you're ready for a second set of eyes, or a plan to keep it clean as you scale, we should talk.",
   ctaLabel:"Book a working session", cta:"audit",
   altIntro:"Not ready to talk yet? "},
  {min:55,label:"Creaking",color:"var(--amber)",
@@ -625,13 +615,13 @@ const VERDICTS = [
   ctaLabel:"Get the full audit", cta:"audit",
   altIntro:"Want to dig in yourself first? "},
  {min:30,label:"At risk",color:"var(--red)",
-  copy:"This is the classic profile of an org that was <b>built fast and inherited by nobody</b>: homegrown, or handed off by a partner who's long gone. You're paying enterprise money for spreadsheet-level trust, and the people who could explain it are one resignation away from gone.",
+  copy:"This is the classic profile of a CRM that was <b>built fast and inherited by nobody</b>: homegrown, or handed off by a partner who's long gone. You're paying enterprise money for spreadsheet-level trust, and the people who could explain it are one resignation away from gone.",
   ctaHead:"You already suspected this. Now you have it in writing.",
-  ctaBody:"The full audit goes where a questionnaire can't: inside the org itself. We inventory what's actually built, what's actually used, what's dangerous, and hand you a prioritized fix-first roadmap.",
+  ctaBody:"The full audit goes where a questionnaire can't: inside the CRM itself. We inventory what's actually built, what's actually used, what's dangerous, and hand you a prioritized fix-first roadmap.",
   ctaLabel:"Book the full audit", cta:"audit",
   altIntro:"On a tight budget? "},
  {min:0,label:"On fire",color:"var(--red)",
-  copy:"You knew before you clicked. This score usually means Salesforce has become a <b>tax everyone resents</b>: untrusted data, unknown automations, and money going out the door for a system working against you. The good news: we've seen worse, and it's recoverable.",
+  copy:"You knew before you clicked. This score usually means your CRM has become a <b>tax everyone resents</b>: untrusted data, unknown automations, and money going out the door for a system working against you. The good news: we've seen worse, and it's recoverable.",
   ctaHead:"Stop paying for a system that's working against you.",
   ctaBody:"Before you rip anything out or sign with another agency, get an honest map of what you have. The audit tells you what to kill, what to keep, and what order to fix it in, from people with no incentive to sell you a rebuild.",
   ctaLabel:"Book the rescue audit", cta:"audit",

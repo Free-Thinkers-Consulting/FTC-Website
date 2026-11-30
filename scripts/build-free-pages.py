@@ -71,7 +71,7 @@ def head(title, desc, path):
   <meta property="og:image:width" content="2400" />
   <meta property="og:image:height" content="1260" />
   <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:alt" content="Free Thinkers Consulting, Salesforce Solutions" />
+  <meta property="og:image:alt" content="Free Thinkers Consulting" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{e(title)}" />
   <meta name="twitter:description" content="{e(desc)}" />

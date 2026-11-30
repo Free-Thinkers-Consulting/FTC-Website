@@ -12,9 +12,9 @@
     {
       "order": 90,
       "href": "/scorecard/",
-      "tag": "Salesforce",
-      "card_title": "The Salesforce Org Health Scorecard",
-      "card_desc": "Grade your Salesforce org in 3 minutes. 20 blunt questions from the audit we run on enterprise orgs. Get a score out of 100 and the one risk to fix first.",
+      "tag": "CRM",
+      "card_title": "The CRM Health Scorecard",
+      "card_desc": "Grade your CRM in 3 minutes. 20 blunt questions from the audit we run on enterprise orgs. Get a score out of 100 and the one risk to fix first.",
       "cta": "Take the scorecard"
     }
   ]
