@@ -18,15 +18,22 @@
   fbq("init", "1034179925665305");
   fbq("track", "PageView");
 
-  /* Membership thank-you page: report the sale once per Stripe checkout. */
+  /* Membership thank-you page: report the sale once per Stripe checkout, with the
+     amount Stripe says was paid. Free test orders report nothing. */
   if (location.pathname === "/membership/welcome/") {
     var id = new URLSearchParams(location.search).get("session_id") || "";
     var key = "meta_purchase_" + id;
     var seen = false;
     try { seen = !!localStorage.getItem(key); } catch (err) {}
     if (/^cs_live_[A-Za-z0-9]{20,}$/.test(id) && !seen) {
-      fbq("track", "Purchase", { value: 97, currency: "USD", content_name: "CLARITY Membership" }, { eventID: id });
-      try { localStorage.setItem(key, "1"); } catch (err) {}
+      fetch("https://start.freethinkersconsulting.com/.netlify/functions/membership-sale?session_id=" + encodeURIComponent(id))
+        .then(function (r) { return r.ok ? r.json() : { value: 0 }; })
+        .then(function (sale) {
+          if (!(sale.value > 0)) return;
+          fbq("track", "Purchase", { value: sale.value, currency: sale.currency, content_name: "CLARITY Membership" }, { eventID: id });
+          try { localStorage.setItem(key, "1"); } catch (err) {}
+        })
+        .catch(function () {});
     }
   }
 })();
