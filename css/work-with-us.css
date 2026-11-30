@@ -1,0 +1,106 @@
+/* ============================================================
+   /work-with-us/ and /membership/ only. Loads after styles.css and reuses its
+   tokens and components (.btn, .section, .cta-band).
+   ============================================================ */
+
+.wwu-page .page-hero { padding: 72px 0 60px; }
+.wwu-page .section { scroll-margin-top: 92px; }
+.wwu-wide { max-width: 1280px; }
+.wwu-page .section-title { margin-bottom: 40px; }
+.wwu-nowrap { white-space: nowrap; }
+
+/* Jump links under the hero text */
+.wwu-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+.wwu-jump a {
+  padding: 10px 24px; border: 1px solid var(--border-hi); border-radius: 999px;
+  font-size: 1rem; font-weight: 600; color: var(--text-1); background: rgba(255,255,255,.05);
+}
+.wwu-jump a:hover { border-color: var(--purple); background: rgba(108,77,255,.22); color: #fff; }
+
+/* Small business: 4 offers in one row, grouped 1 / 2 / 1 under three levels.
+   Rows: level header, name, price, button, bullets. Subgrid lines them all up. */
+.wwu-levels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(5, auto); column-gap: 18px; }
+.wwu-level { grid-column: span 1; grid-row: 1 / span 5; display: grid; grid-template-columns: subgrid; grid-template-rows: subgrid; }
+.wwu-level.is-dwy { grid-column: span 2; }
+.wwu-level-head { grid-column: 1 / -1; padding: 20px 24px; margin-bottom: 18px; border-radius: var(--radius); color: #fff; }
+.wwu-level-head h3 { margin: 0 0 4px; font-size: 1.35rem; font-weight: 800; text-transform: uppercase; letter-spacing: .01em; color: #fff; }
+.wwu-level-head p { margin: 0; font-size: 1.02rem; color: rgba(255,255,255,.92); }
+.is-diy .wwu-level-head { background: rgba(108,77,255,.28); }
+.is-dwy .wwu-level-head { background: rgba(108,77,255,.58); }
+.is-dfy .wwu-level-head { background: var(--grad); }
+
+.wwu-card {
+  grid-row: 2 / span 4; display: grid; grid-template-rows: subgrid; scroll-margin-top: 112px;
+  padding: 28px 24px 30px; background: var(--surface-2); border: 1px solid var(--border-hi); border-radius: var(--radius);
+}
+.wwu-card h4 { margin: 0 0 10px; font-size: 1.2rem; line-height: 1.2; align-self: end; }
+.wwu-price { margin: 0 0 22px; font-size: 2.5rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; color: var(--text-1); }
+.wwu-price span { font-size: 1.02rem; font-weight: 600; letter-spacing: 0; color: var(--text-2); }
+.wwu-action { padding-bottom: 22px; border-bottom: 1px solid var(--border-hi); }
+.wwu-action .btn { width: 100%; padding-left: 14px; padding-right: 14px; }
+.wwu-list { list-style: none; margin: 0; padding: 22px 0 0; }
+.wwu-list li { position: relative; padding-left: 28px; font-size: 1rem; line-height: 1.5; color: var(--text-2); }
+.wwu-list li + li { margin-top: 12px; }
+.wwu-list li::before { content: "\2713"; position: absolute; left: 0; top: 0; color: var(--purple-text); font-weight: 700; }
+
+/* Text links inside bullets and answers */
+.wwu-list a, .wwu-faq details a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Enterprise: one wide card so it reads as a different kind of offer */
+.wwu-ent-card {
+  display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; scroll-margin-top: 112px;
+  max-width: 980px; margin: 0 auto; padding: 44px 48px; border: 1px solid rgba(108,77,255,.6); border-radius: 20px;
+  background: radial-gradient(700px 320px at 0% 0%, rgba(108,77,255,.26), transparent 70%), var(--surface-2);
+}
+.wwu-ent-main .eyebrow { margin-bottom: 12px; }
+.wwu-ent-main h3 { font-size: 1.7rem; margin: 0 0 10px; }
+.wwu-ent-card .wwu-list { padding: 0; }
+.wwu-ent-card .wwu-list li { font-size: 1.1rem; }
+.wwu-ent-card .wwu-list li + li { margin-top: 16px; }
+
+/* Placeholder text that still needs a real value */
+.wwu-todo { color: #FBBF24; border-bottom: 1px dashed #FBBF24; overflow-wrap: anywhere; }
+.wwu-todo-line { margin: 12px 0 0; text-align: center; font-size: .84rem; line-height: 1.4; }
+
+/* FAQ accordion: native <details>, one level */
+.wwu-faq { max-width: 760px; margin: 0 auto; border-bottom: 1px solid var(--border-hi); }
+.wwu-faq details { border-top: 1px solid var(--border-hi); }
+.wwu-faq summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  padding: 22px 4px; cursor: pointer; list-style: none;
+  font-size: 1.12rem; font-weight: 700; line-height: 1.35; color: var(--text-1);
+}
+.wwu-faq summary::-webkit-details-marker { display: none; }
+.wwu-faq summary::after { content: "+"; flex-shrink: 0; font-size: 1.6rem; font-weight: 500; line-height: 1; color: var(--purple-text); }
+.wwu-faq details[open] summary::after { content: "\2212"; }
+.wwu-faq summary:hover { color: #C4B5FD; }
+.wwu-faq details p { margin: 0; padding: 0 44px 24px 4px; color: var(--text-2); }
+
+/* Membership page */
+.wwu-page .step .eyebrow { margin-bottom: 12px; color: var(--purple-text); }
+.wwu-page .section.soft .step { background: var(--surface-2); border-color: var(--border-hi); }
+
+.wwu-cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 24px; }
+
+/* Keyboard focus */
+.wwu-page .btn:focus-visible, .wwu-list a:focus-visible, .wwu-faq details a:focus-visible, .wwu-faq summary:focus-visible { outline: 3px solid #C4B5FD; outline-offset: 4px; }
+
+@media (max-width: 1100px) {
+  .wwu-levels { display: block; }
+  .wwu-level { display: grid; grid-template-columns: 1fr; grid-template-rows: none; gap: 18px; }
+  .wwu-level.is-dwy { grid-template-columns: 1fr 1fr; }
+  .wwu-level + .wwu-level { margin-top: 48px; }
+  .wwu-level-head { margin-bottom: 0; }
+  .wwu-card { display: flex; flex-direction: column; grid-row: auto; }
+  .wwu-card h4 { align-self: auto; }
+}
+@media (max-width: 760px) {
+  .wwu-level.is-dwy { grid-template-columns: 1fr; }
+  .wwu-ent-card { grid-template-columns: 1fr; gap: 32px; padding: 32px 26px; }
+}
+@media (max-width: 480px) {
+  .wwu-page .page-hero { padding: 56px 0 48px; }
+  .wwu-page .section { padding: 60px 0; }
+  .wwu-page .section-title { margin-bottom: 28px; }
+  .wwu-ent-main .btn, .wwu-cta-actions .btn { width: 100%; }
+}
