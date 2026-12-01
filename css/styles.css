@@ -206,26 +206,36 @@ header, section, footer, .container { position: relative; z-index: 1; }
 }
 .slider-reel {
   display: flex; flex-direction: column; align-items: center;
-  animation: reelUp 20s cubic-bezier(0.76, 0, 0.24, 1) infinite;
+  animation: reelUp 20.6s cubic-bezier(0.76, 0, 0.24, 1) infinite;
 }
 .slider-reel span {
   height: clamp(120px, 17vw, 156px);
   display: flex; align-items: center; justify-content: center; text-align: center;
   font-size: clamp(34px, 5.6vw, 66px);
-  font-weight: 800; letter-spacing: -0.035em; line-height: 1.05;
+  font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; text-wrap: balance;
   background: linear-gradient(92deg, #A78BFA 0%, #6C4DFF 60%, #4B3BFF 100%);
   -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
 }
+/* 8 lines, then a repeat of the first so the loop never rewinds.
+   Short lines hold briefly, the last two hold longest. If the number of
+   lines changes, update the /9 and the stops below. */
 @keyframes reelUp {
-  0%,12%   { transform: translateY(0); }
-  17%,29%  { transform: translateY(-20%); }
-  34%,46%  { transform: translateY(-40%); }
-  51%,63%  { transform: translateY(-60%); }
-  68%,80%  { transform: translateY(-80%); }
-  85%,100% { transform: translateY(0); }
+  0%, 9.22% { transform: translateY(0); }
+  12.62%, 21.84% { transform: translateY(calc(-100% * 1 / 9)); }
+  25.24%, 30.58% { transform: translateY(calc(-100% * 2 / 9)); }
+  33.98%, 39.32% { transform: translateY(calc(-100% * 3 / 9)); }
+  42.72%, 48.54% { transform: translateY(calc(-100% * 4 / 9)); }
+  51.94%, 61.17% { transform: translateY(calc(-100% * 5 / 9)); }
+  64.56%, 78.64% { transform: translateY(calc(-100% * 6 / 9)); }
+  82.04%, 96.60% { transform: translateY(calc(-100% * 7 / 9)); }
+  100% { transform: translateY(calc(-100% * 8 / 9)); }
 }
 @media (prefers-reduced-motion: reduce) {
+  /* no motion: show the whole list, stacked */
+  .slider-track { height: auto; }
   .slider-reel { animation: none; }
+  .slider-reel span { height: auto; padding: 5px 0; font-size: clamp(22px, 3vw, 34px); }
+  .slider-reel span[aria-hidden] { display: none; }
   .marquee-track { animation: none; }
 }
 .why-sub {
