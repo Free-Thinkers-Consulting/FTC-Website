@@ -13,10 +13,10 @@
   <script src="/js/meta-pixel.js" async></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Industries We Serve | Free Thinkers Consulting</title>
-  <meta name="description" content="Tailored CRM solutions for fintech, manufacturing, and professional services." />
-  <meta property="og:title" content="Industries We Serve | Free Thinkers Consulting" />
-  <meta property="og:description" content="Tailored CRM solutions across industries." />
+  <title>Industries We Have Worked With | Free Thinkers Consulting</title>
+  <meta name="description" content="Industries Free Thinkers Consulting has worked with, from lending and wealth management to manufacturing, logistics, and nonprofits." />
+  <meta property="og:title" content="Industries We Have Worked With | Free Thinkers Consulting" />
+  <meta property="og:description" content="Industries Free Thinkers Consulting has worked with, from lending and wealth management to manufacturing, logistics, and nonprofits." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://freethinkersconsulting.com/industries/" />
   <meta property="og:site_name" content="Free Thinkers Consulting" />
@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/styles.css?v=16" />
+  <link rel="stylesheet" href="/css/industries.css?v=1" />
   <link rel="canonical" href="https://freethinkersconsulting.com/industries/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -77,47 +78,84 @@
   <section class="page-hero">
     <div class="container">
       <p class="eyebrow">Custom CRM Development</p>
-      <h1>Solutions Tailored To Your Industry</h1>
+      <h1>Industries We Have Worked With</h1>
       <p class="lead">We partner with businesses across a wide range of industries to deliver tailored CRM solutions, adapting our approach to the realities of your sector.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
-
-      <div class="feature-row anchor-offset" id="fintech">
-        <div class="feature-row-media">
-          <img src="/assets/Service_img-1.jpeg" alt="Fintech CRM solutions" loading="lazy" />
-        </div>
-        <div>
-          <h2>Fintech</h2>
-          <p>Streamline your financial operations with customized CRM solutions. We help fintech companies automate processes, ensure compliance, and enhance customer interactions, all while providing secure data management tailored to the complexities of the financial sector.</p>
-          <a class="btn btn-outline" href="/contact/">Speak To An Expert <span class="arrow">&#8594;</span></a>
-        </div>
-      </div>
-
-      <div class="feature-row reverse anchor-offset" id="manufacture">
-        <div class="feature-row-media">
-          <img src="/assets/Service_img-3.jpeg" alt="Manufacturing CRM solutions" loading="lazy" />
-        </div>
-        <div>
-          <h2>Manufacturing</h2>
-          <p>Drive efficiency in your manufacturing operations with our CRM solutions. We assist manufacturers in managing supply chains, tracking inventory, and improving customer service by providing real-time insights and automating essential processes.</p>
-          <a class="btn btn-outline" href="/contact/">Speak To An Expert <span class="arrow">&#8594;</span></a>
-        </div>
-      </div>
-
-      <div class="feature-row anchor-offset" id="professional">
-        <div class="feature-row-media">
-          <img src="/assets/Service_img-2.jpeg" alt="Professional and field services CRM solutions" loading="lazy" />
-        </div>
-        <div>
-          <h2>Professional Services</h2>
-          <p>Optimize your service operations with the right CRM. From managing client relationships to streamlining scheduling, dispatch, and project tracking, our tailored solutions help professional and field service businesses work smarter and keep customers loyal.</p>
-          <a class="btn btn-outline" href="/contact/">Speak To An Expert <span class="arrow">&#8594;</span></a>
-        </div>
-      </div>
-
+      <!-- Icons: Lucide (ISC license), https://lucide.dev/license -->
+      <ul class="industry-list">
+        <li class="industry" id="fintech">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></svg></span>
+          <h2>Fintech and Small Business Lending</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+          <h2>Mortgage Lending</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+          <h2>Wealth Management</h2>
+        </li>
+        <li class="industry" id="manufacture">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/></svg></span>
+          <h2>Steel Manufacturing</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8.35V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.35A2 2 0 0 1 3.26 6.5l8-3.2a2 2 0 0 1 1.48 0l8 3.2A2 2 0 0 1 22 8.35Z"/><path d="M6 18h12"/><path d="M6 14h12"/><rect width="12" height="12" x="6" y="10"/></svg></span>
+          <h2>Metal Buildings</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/><path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"/><path d="m14 16-3 3 3 3"/><path d="M8.293 13.596 7.196 9.5 3.1 10.598"/><path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843"/><path d="m13.378 9.633 4.096 1.098 1.097-4.096"/></svg></span>
+          <h2>Metal Recycling</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12H5a2 2 0 0 0-2 2v5"/><circle cx="13" cy="19" r="2"/><circle cx="5" cy="19" r="2"/><path d="M8 19h3m5-17v17h6M6 12V7c0-1.1.9-2 2-2h3l5 5"/></svg></span>
+          <h2>Material Handling</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span>
+          <h2>Parcel Shipping and Logistics</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6.5V3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.5"/><path d="M9 18h8"/><path d="M18 3h-3"/><path d="M11 3a6 6 0 0 0-6 6v11"/><path d="M5 13h4"/><path d="M17 10a4 4 0 0 0-8 0v10a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2Z"/></svg></span>
+          <h2>Fire Protection</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></span>
+          <h2>Sports Travel and Events</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"/><path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"/><path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"/><path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"/></svg></span>
+          <h2>Animal Feed and Agriculture</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg></span>
+          <h2>Employee Benefits</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M19.938 10.5a4 4 0 0 1 .585.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M19.967 17.484A4 4 0 0 1 18 18"/></svg></span>
+          <h2>Mental Health Nonprofits</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg></span>
+          <h2>Water and Environment Nonprofits</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg></span>
+          <h2>Caregiver Support Nonprofits</h2>
+        </li>
+        <li class="industry">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg></span>
+          <h2>Media Analytics Software</h2>
+        </li>
+        <li class="industry" id="professional">
+          <span class="industry-pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></span>
+          <h2>Consulting Firms</h2>
+        </li>
+      </ul>
     </div>
   </section>
 
