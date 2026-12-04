@@ -102,7 +102,7 @@
         <div class="ls-done" id="ls-done" role="status" hidden>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
           <h1>You&rsquo;re on the list!</h1>
-          <p id="ls-done-text">Thanks. We&rsquo;ll be in touch. Keep an eye on your inbox.</p>
+          <p id="ls-done-text">Thanks. Keep an eye on your inbox for emails from hey@freethinkersconsulting.com.</p>
           <p class="ls-note">Can&rsquo;t find our emails? Check your Promotions or Spam folder.</p>
         </div>
       </div>
@@ -200,7 +200,7 @@
           if (window.fbq) window.fbq("track", "Lead", { content_name: "list_signup", list: list });
           if (window.gtag) window.gtag("event", "generate_lead", { list: list });
           document.getElementById("ls-done-text").textContent =
-            "Thanks, " + firstName + ". We'll be in touch at " + mail + ". Keep an eye on your inbox.";
+            "Thanks, " + firstName + ". Keep an eye on your inbox for emails from hey@freethinkersconsulting.com.";
           document.getElementById("ls-signup").hidden = true;
           document.getElementById("ls-done").hidden = false;
           window.scrollTo(0, 0);
