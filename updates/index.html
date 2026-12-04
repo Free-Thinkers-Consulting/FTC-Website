@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JH1Y4WZPBW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-JH1Y4WZPBW');
+  </script>
+  <script src="/js/meta-pixel.js" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Get on the List | Free Thinkers Consulting</title>
+  <meta name="description" content="Be the first to hear about our free trainings, webinars, and new ways to use AI with your CRM." />
+  <meta property="og:title" content="Get on the List | Free Thinkers Consulting" />
+  <meta property="og:description" content="Be the first to hear about our free trainings, webinars, and new ways to use AI with your CRM." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://freethinkersconsulting.com/updates/" />
+  <meta property="og:site_name" content="Free Thinkers Consulting" />
+  <meta property="og:image" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
+  <meta property="og:image:secure_url" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
+  <meta property="og:image:width" content="2400" />
+  <meta property="og:image:height" content="1260" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Free Thinkers Consulting" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Get on the List | Free Thinkers Consulting" />
+  <meta name="twitter:description" content="Be the first to hear about our free trainings, webinars, and new ways to use AI with your CRM." />
+  <meta name="twitter:image" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css?v=17" />
+  <link rel="stylesheet" href="/css/updates.css?v=1" />
+  <link rel="canonical" href="https://freethinkersconsulting.com/updates/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</head>
+<body>
+  <!--
+    General email signup for any campaign (webinar waitlist, newsletter, new course).
+    The words are the same for every campaign. Each campaign adds its own name to the link:
+      freethinkersconsulting.com/updates?list=webinar  ->  Kit tag "Signup: webinar"
+      freethinkersconsulting.com/updates               ->  Kit tag "Signup: general"
+    New names need no change: the tag is made in Kit on the first signup.
+    Signups go to the list-signup function on the start site
+    (repo oporter1/ftc-landing-page-copy, netlify/functions/list-signup.ts).
+  -->
+  <main class="ls-page">
+    <div class="ls-wrap">
+      <a class="ls-logo" href="/" aria-label="Free Thinkers Consulting home">
+        <img src="/assets/image.png" alt="Free Thinkers Consulting" height="46" />
+      </a>
+
+      <div class="ls-card">
+        <div id="ls-signup">
+          <div class="ls-head">
+            <span class="ls-eyebrow">Free Thinkers Consulting</span>
+            <h1>Get on the List</h1>
+            <p class="ls-sub">Be the first to hear about our free trainings, webinars, and new ways to use AI with your CRM.</p>
+          </div>
+
+          <form class="ls-form" id="ls-form" novalidate>
+            <label for="ls-first">First name</label>
+            <input id="ls-first" name="firstName" type="text" autocomplete="given-name" />
+
+            <label for="ls-email">Email</label>
+            <input id="ls-email" name="email" type="email" autocomplete="email" />
+
+            <label for="ls-crm">Which CRM do you use?</label>
+            <select id="ls-crm" name="crm">
+              <option value="" disabled selected>Select one…</option>
+              <option>Salesforce</option>
+              <option>HubSpot</option>
+              <option>Pipedrive</option>
+              <option>Zoho</option>
+              <option>GoHighLevel</option>
+              <option>Monday</option>
+              <option>Spreadsheets / no CRM yet</option>
+              <option>Other</option>
+            </select>
+            <input id="ls-crm-other" class="ls-other" name="crm_other" type="text" placeholder="Which CRM?" aria-label="Which CRM?" hidden />
+
+            <!-- Honeypot, hidden from people -->
+            <div class="ls-hp" aria-hidden="true">
+              <input id="ls-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="ls-turnstile" id="ls-turnstile"></div>
+            <p class="ls-error" id="ls-error" role="alert"></p>
+
+            <button class="ls-btn" id="ls-btn" type="submit">Sign Me Up &rarr;</button>
+            <p class="ls-fine">Free. Unsubscribe anytime.</p>
+          </form>
+        </div>
+
+        <div class="ls-done" id="ls-done" role="status" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+          <h1>You&rsquo;re on the list!</h1>
+          <p id="ls-done-text">Thanks. We&rsquo;ll be in touch. Keep an eye on your inbox.</p>
+          <p class="ls-note">Can&rsquo;t find our emails? Check your Promotions or Spam folder.</p>
+        </div>
+      </div>
+
+      <div class="ls-foot">
+        <div>Questions? <a href="mailto:hey@freethinkersconsulting.com">hey@freethinkersconsulting.com</a></div>
+        <div><a href="/privacy-policy/">Privacy</a></div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    var SIGNUP_URL = "https://start.freethinkersconsulting.com/.netlify/functions/list-signup";
+    // Cloudflare Turnstile. The real key only works on the live domain; previews and local
+    // copies use Cloudflare's always-pass test key (its tokens fail the live check on purpose).
+    var SITE_KEY = "0x4AAAAAAE8ZNXIb9ouv5JZD";
+    var TEST_KEY = "1x00000000000000000000AA";
+    var host = location.hostname;
+    var isLive = host === "freethinkersconsulting.com" || host === "www.freethinkersconsulting.com";
+
+    // Same rules as cleanListName in the list-signup function, so the page and Kit agree.
+    function cleanListName(raw) {
+      var s = (raw || "").toLowerCase()
+        .replace(/[^a-z0-9-]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "")
+        .slice(0, 40).replace(/-$/, "");
+      return s || "general";
+    }
+    var list = cleanListName(new URLSearchParams(location.search).get("list"));
+
+    var form = document.getElementById("ls-form");
+    var first = document.getElementById("ls-first");
+    var email = document.getElementById("ls-email");
+    var crm = document.getElementById("ls-crm");
+    var crmOther = document.getElementById("ls-crm-other");
+    var hp = document.getElementById("ls-website");
+    var btn = document.getElementById("ls-btn");
+    var errorEl = document.getElementById("ls-error");
+    var token = "";
+
+    crm.addEventListener("change", function () {
+      crmOther.hidden = crm.value !== "Other";
+      if (!crmOther.hidden) crmOther.focus();
+    });
+
+    (function mountTurnstile() {
+      if (!window.turnstile || typeof window.turnstile.render !== "function") {
+        setTimeout(mountTurnstile, 200);
+        return;
+      }
+      window.turnstile.render("#ls-turnstile", {
+        sitekey: isLive ? SITE_KEY : TEST_KEY,
+        theme: "dark",
+        callback: function (t) { token = t; },
+        "expired-callback": function () { token = ""; },
+        "error-callback": function () { token = ""; }
+      });
+    })();
+
+    function showError(msg) { errorEl.textContent = msg; }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      showError("");
+      var firstName = first.value.trim();
+      var mail = email.value.trim();
+      if (!firstName || !mail) { showError("Please enter your first name and email."); return; }
+      if (!crm.value || (crm.value === "Other" && !crmOther.value.trim())) {
+        showError("Please tell us which CRM you use.");
+        return;
+      }
+      if (!token) { showError("Please complete the verification."); return; }
+
+      btn.disabled = true;
+      btn.textContent = "Signing you up…";
+      fetch(SIGNUP_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          firstName: firstName,
+          email: mail,
+          crm: crm.value,
+          crm_other: crm.value === "Other" ? crmOther.value.trim() : undefined,
+          list: list,
+          turnstileToken: token,
+          hp: hp.value.trim()
+        })
+      })
+        .then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            if (!res.ok) throw new Error(data.error || "Something went wrong. Please try again.");
+          });
+        })
+        .then(function () {
+          if (window.fbq) window.fbq("track", "Lead", { content_name: "list_signup", list: list });
+          if (window.gtag) window.gtag("event", "generate_lead", { list: list });
+          document.getElementById("ls-done-text").textContent =
+            "Thanks, " + firstName + ". We'll be in touch at " + mail + ". Keep an eye on your inbox.";
+          document.getElementById("ls-signup").hidden = true;
+          document.getElementById("ls-done").hidden = false;
+          window.scrollTo(0, 0);
+        })
+        .catch(function (err) {
+          showError(err && err.message && err.message !== "Failed to fetch"
+            ? err.message : "Something went wrong. Please try again.");
+          btn.disabled = false;
+          btn.innerHTML = "Sign Me Up &rarr;";
+          if (window.turnstile) { try { window.turnstile.reset("#ls-turnstile"); } catch (x) {} }
+          token = "";
+        });
+    });
+  })();
+  </script>
+</body>
+</html>
