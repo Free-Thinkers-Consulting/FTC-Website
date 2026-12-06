@@ -1,0 +1,93 @@
+{
+  "slug": "sales-roleplay-prompt",
+  "keyword": "PRACTICE",
+  "order": 10.5,
+  "tag": "Claude voice mode",
+  "title_main": "The Sales Roleplay",
+  "title_accent": "Prompt",
+  "card_title": "The Sales Call Roleplay Prompt",
+  "card_desc": "Practice your next sales call out loud. Claude plays a tough buyer, pushes back on price and timing, then tells you the one thing to fix.",
+  "meta_title": "The Sales Call Roleplay Prompt for Claude Voice Mode (Free) | Olivia Porter",
+  "meta_description": "Practice a sales call out loud with Claude voice mode. Claude plays a skeptical buyer, pushes back on price, timing and delivery, then scores you and tells you the one thing to fix before your real call.",
+  "sub": "Practice your next sales call out loud with Claude. It plays a tough buyer, pushes back hard, then tells you the one thing to fix.",
+  "checklist": false,
+  "intro": [
+    "Here's my sales call roleplay prompt. Claude plays a skeptical buyer, and you practice out loud like it's the real call.",
+    "It takes about 5 minutes. Do it right before any big call."
+  ],
+  "sections": [
+    {
+      "label": "Step 1",
+      "title": "Set up the call",
+      "steps": [
+        {
+          "title": "Paste this into a new chat",
+          "text": "Open the Claude app on your phone and start a new chat. Paste this in, fill in the 4 brackets, and send it.",
+          "prompt": "You're a skeptical [type of buyer] at a [type of company]. I'm selling [your offer] for [price]. Push back hard on price, timing, and whether I can deliver. Don't make it easy. When I say stop, score me: what landed, what didn't, and the one thing to fix before my real call."
+        },
+        {
+          "title": "Use a type, not a name",
+          "text": "Describe the buyer. Don't name them. Fill in “CFO” and “50-person logistics company,” not your real prospect's name. Claude doesn't need private deal details to push back on you.",
+          "link": {
+            "href": "/free/never-paste-list/",
+            "text": "Leave out anything on my never-paste list"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Step 2",
+      "title": "Practice out loud",
+      "steps": [
+        {
+          "title": "Turn on voice mode",
+          "text": "Tap the sound wave icon next to the microphone in the text box, and pick a voice. On the web or the desktop app, it's the sound wave in the lower right corner of the chat. Voice mode is on every Claude plan, free included.",
+          "link": {
+            "href": "https://support.claude.com/en/articles/11101966-use-voice-mode",
+            "text": "How voice mode works"
+          }
+        },
+        {
+          "title": "Talk like it's the real call",
+          "text": "Open the way you would on the real call. Don't read from a script. When it pushes back on price, timing, or whether you can deliver, answer out loud and keep going. If you stumble, keep going. Better here than on the real call."
+        },
+        {
+          "title": "Say “stop” to get your score",
+          "text": "When you're done, say “stop” out loud. Claude tells you what landed, what didn't, and the one thing to fix before your real call. Say it before you turn voice mode off. Want it in writing? Turn voice mode off and ask it to write your score down."
+        },
+        {
+          "title": "Fix the one thing, then go again",
+          "text": "Don't try to fix everything. Fix the one thing it flags, then say “Let's go again.” Want it tougher? Tell it the objection you dread most and ask it to use that one."
+        }
+      ]
+    },
+    {
+      "label": "Step 3",
+      "title": "Around the real call",
+      "steps": [
+        {
+          "title": "Prep first",
+          "text": "Got a real call coming up? Run my call prep prompt first. It pulls the deal and recent history from your CRM, so you know what to practice for.",
+          "link": {
+            "href": "/free/call-prep-prompt/",
+            "text": "Get the call prep prompt"
+          }
+        },
+        {
+          "title": "Send the follow-up",
+          "text": "After the real call, turn your notes into a short follow-up email with next steps, owners and dates.",
+          "link": {
+            "href": "/free/follow-up-email-prompt/",
+            "text": "Get the follow-up email prompt"
+          }
+        }
+      ]
+    }
+  ],
+  "offer": {
+    "label": "The CLARITY Method",
+    "headline": "Want to see which deals will actually close?",
+    "card_headline": "Want to see what will close?",
+    "body": "CLARITY is my 30-day course for setting up your CRM the way a senior architect would, with AI (Claude or ChatGPT) helping along the way."
+  }
+}
