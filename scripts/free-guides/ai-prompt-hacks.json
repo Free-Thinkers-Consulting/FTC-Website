@@ -1,0 +1,86 @@
+{
+  "slug": "ai-prompt-hacks",
+  "keyword": "HACKS",
+  "order": 22,
+  "tag": "Claude or ChatGPT",
+  "title_main": "5 AI Prompts That",
+  "title_accent": "Actually Work",
+  "card_title": "5 AI Prompt Hacks That Actually Work",
+  "card_desc": "Five copy and paste lines that get better answers from Claude or ChatGPT: questions first, an example, the reader, 3 versions, and what it's unsure about.",
+  "meta_title": "5 AI Prompt Hacks That Actually Work for Business Owners (Free) | Olivia Porter",
+  "meta_description": "Five copy and paste prompts for Claude and ChatGPT: make it ask questions first, show it an example, name the reader, ask for 3 versions, and ask what it's unsure about.",
+  "sub": "I tested the viral AI hacks. These 5 actually work in Claude and ChatGPT. Copy them as you need them.",
+  "checklist": false,
+  "intro": [
+    "Here are all 5, ready to copy. They work in Claude and ChatGPT.",
+    "Use the first 3 when you ask for something. Use the last 2 when the answer comes back."
+  ],
+  "sections": [
+    {
+      "label": "Before it starts",
+      "title": "Set it up to get it right",
+      "steps": [
+        {
+          "title": "Make it ask questions first",
+          "text": "Put this at the start of any request. It stops the AI from guessing what you want.",
+          "prompt": "Before you start, ask me 5 questions so you get this right."
+        },
+        {
+          "title": "Show it what good looks like",
+          "text": "Add this line, then paste one example you like: an email you sent, a proposal that won, a post that did well.",
+          "prompt": "Here's an example of what good looks like:",
+          "link": {
+            "href": "/free/never-paste-list/",
+            "text": "Leave out anything on my never-paste list"
+          }
+        },
+        {
+          "title": "Tell it who's reading",
+          "text": "For example: a busy CFO who cares about cost and risk. The same email reads very differently to a new lead than to a client of five years.",
+          "prompt": "The person reading this is [who they are and what they care about]."
+        }
+      ]
+    },
+    {
+      "label": "After it answers",
+      "title": "Get a better answer",
+      "steps": [
+        {
+          "title": "Ask for 3 versions",
+          "text": "Picking is faster than fixing. Then ask it to mix the parts you like.",
+          "prompt": "Give me 3 versions so I can pick one."
+        },
+        {
+          "title": "Ask what it's unsure about",
+          "text": "AI fills gaps with guesses. This makes it tell you where it guessed, so you can check those parts first.",
+          "prompt": "What are you unsure about or assuming?"
+        }
+      ]
+    },
+    {
+      "label": "All together",
+      "title": "One prompt with all 5",
+      "steps": [
+        {
+          "title": "Copy this template",
+          "text": "Fill in the brackets and paste it into a new chat.",
+          "prompt": "Before you start, ask me 5 questions so you get this right.\n\nWhat I need: [describe the task]\n\nThe person reading this is [who they are and what they care about].\n\nHere's an example of what good looks like:\n[paste one example]\n\nGive me 3 versions so I can pick one. Then tell me what you're unsure about or assuming."
+        },
+        {
+          "title": "Stop repeating yourself",
+          "text": "Tired of explaining your business every chat? Teach Claude once with a project.",
+          "link": {
+            "href": "/free/claude-starter-prompts/",
+            "text": "Get my 3 starter prompts for Claude"
+          }
+        }
+      ]
+    }
+  ],
+  "offer": {
+    "label": "The CLARITY Method",
+    "headline": "Want AI working inside your business every day?",
+    "card_headline": "Ready to put AI to work every day?",
+    "body": "CLARITY is my 30-day course for setting up your CRM the way a senior architect would, with AI (Claude or ChatGPT) helping along the way."
+  }
+}

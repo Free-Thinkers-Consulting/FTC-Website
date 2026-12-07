@@ -1,0 +1,117 @@
+{
+  "slug": "pipeline-questions",
+  "keyword": "FORECAST",
+  "order": 24,
+  "tag": "AI + your CRM",
+  "title_main": "5 Questions I Ask AI",
+  "title_accent": "About My Pipeline",
+  "card_title": "The 5 Questions I Ask AI About My Pipeline",
+  "card_desc": "Paste in your deals and ask these one at a time: quiet deals, late deals, stuck deals, next steps, and what will really close this month.",
+  "meta_title": "5 Questions to Ask AI About Your Sales Pipeline (Free Prompts) | Olivia Porter",
+  "meta_description": "Export your deals, take out client names, and ask Claude or ChatGPT these 5 questions: which deals went quiet, which are past due, which are stuck, the next step for your top 5, and what will realistically close.",
+  "sub": "Skip the pipeline meeting. Paste in your deals and ask these 5 questions, one at a time.",
+  "checklist": false,
+  "intro": [
+    "Here are the questions I ask AI about my pipeline. They work in Claude or ChatGPT.",
+    "Do it every Monday instead of calling a meeting."
+  ],
+  "sections": [
+    {
+      "label": "Step 1",
+      "title": "Get your deals ready",
+      "steps": [
+        {
+          "title": "Export your open deals",
+          "text": "Pull a list of your open deals from your CRM into a spreadsheet with these columns:",
+          "list": [
+            "Deal (Deal A, Deal B, not client names)",
+            "Stage",
+            "Amount",
+            "Close date",
+            "Last activity date"
+          ]
+        },
+        {
+          "title": "Take out names and private details",
+          "text": "Swap client names for Deal A, Deal B before you paste. AI doesn't need names to spot a stuck deal.",
+          "link": {
+            "href": "/free/never-paste-list/",
+            "text": "Leave out anything on my never-paste list"
+          }
+        },
+        {
+          "title": "Or connect your CRM",
+          "text": "If your CRM connects to Claude, it can read your deals directly. My call prep guide shows how to connect it.",
+          "link": {
+            "href": "/free/call-prep-prompt/",
+            "text": "See how to connect your CRM"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Step 2",
+      "title": "Ask one question at a time",
+      "steps": [
+        {
+          "title": "Start the chat",
+          "text": "Start a new chat. Paste your deals in, fill in today's date, and add this:",
+          "prompt": "Here is my open pipeline: each deal's stage, amount, close date and last activity date. Today is [date]. I'm going to ask you questions about it one at a time. Only use the data I give you. If something is missing, say so instead of guessing."
+        },
+        {
+          "title": "Which deals went quiet?",
+          "text": "Then ask:",
+          "prompt": "Which deals have had no activity in the last 7 days?"
+        },
+        {
+          "title": "Which deals are late?",
+          "text": "Next:",
+          "prompt": "Which deals are past their close date?"
+        },
+        {
+          "title": "Which deals are stuck?",
+          "text": "Next:",
+          "prompt": "Which deals have sat in the same stage the longest?"
+        },
+        {
+          "title": "What's the next step?",
+          "text": "Next:",
+          "prompt": "What is my one next step for each of my top 5 deals?"
+        },
+        {
+          "title": "What will really close?",
+          "text": "Last:",
+          "prompt": "Based on these stages and amounts, what is realistic to close this month?"
+        }
+      ]
+    },
+    {
+      "label": "Step 3",
+      "title": "Act on it",
+      "steps": [
+        {
+          "title": "Check before you act",
+          "text": "AI can get things wrong. If an amount or a date looks off, check it in your CRM."
+        },
+        {
+          "title": "Call the quiet deals first",
+          "text": "Start with the deals that went quiet. Give every open deal a next step and a date in your CRM. Close the ones you can't."
+        },
+        {
+          "title": "Build a Monday dashboard",
+          "text": "Salesforce and HubSpot both have dashboards built in. Put 4 things on one: open deals by stage, deals with no activity in the last 7 days, deals closing this month, and deals won this month. Check it every Monday.",
+          "link": {
+            "href": "/free/checklist/",
+            "text": "Get my 30-day CRM and AI checklist"
+          }
+        }
+      ]
+    }
+  ],
+  "offer": {
+    "label": "The CLARITY Method",
+    "headline": "Want to see which deals will actually close?",
+    "card_headline": "Want to see what will close?",
+    "body": "CLARITY is my 30-day course for setting up your CRM the way a senior architect would, with AI (Claude or ChatGPT) helping along the way."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "ai-exec-team-setup",
+  "keyword": "TEAM",
+  "order": 20,
+  "tag": "Claude skills",
+  "title_main": "Set Up Your AI",
+  "title_accent": "Exec Team",
+  "card_title": "How I Set Up My AI Exec Team in Claude",
+  "card_desc": "Start with one role, like a CFO or sales assistant. One prompt writes its instructions and rules, then you save it as a skill and reuse it.",
+  "meta_title": "How to Set Up an AI Exec Team in Claude (Free Prompt) | Olivia Porter",
+  "meta_description": "Set up your first AI assistant in Claude: a CFO, marketing, sales or ops role with clear instructions, its own sources, and one rule: it asks before it sends, spends or deletes. Then save it as a skill.",
+  "sub": "Start with one role, not five. One prompt sets it up, one rule keeps it safe, and a skill makes it reusable.",
+  "checklist": false,
+  "intro": [
+    "Here's how I set up my AI exec team in Claude. Mine has a CFO, marketing, sales, ops and legal, but I started with one.",
+    "Pick the role that would save you the most time. Set it up, use it for a week, then add the next one."
+  ],
+  "sections": [
+    {
+      "label": "Step 1",
+      "title": "Pick your first role",
+      "steps": [
+        {
+          "title": "Start with one",
+          "text": "Pick the job that eats the most of your week. Here's what each of mine does:",
+          "list": [
+            "CFO: checks every invoice against my books.",
+            "Marketing: tells me which posts actually worked.",
+            "Sales: preps me before every call.",
+            "Ops: flags who's overbooked before it breaks.",
+            "Legal: flags contract risk. It's still not a lawyer."
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Step 2",
+      "title": "Write its instructions",
+      "steps": [
+        {
+          "title": "Paste this into Claude",
+          "text": "Start a new chat. Pick one role from the bracket, paste this in, and answer its 5 questions.",
+          "prompt": "Help me set up a [CFO / marketing / sales / ops] assistant for my business. Ask me 5 questions first. Then write its instructions: what it owns, where its info lives (which files and tools), what it can do on its own, and what it must ask me before doing. Then help me save it as a skill so I can reuse it. Never use em dashes."
+        },
+        {
+          "title": "Tell it where its info lives",
+          "text": "Name the files and tools it should use, like your accounting export, your CRM, or a folder of past proposals. To let it read your tools, connect them in Claude under Customize > Connectors.",
+          "link": {
+            "href": "/free/claude-starter-prompts/",
+            "text": "See my starter prompts for Projects and Connectors"
+          }
+        },
+        {
+          "title": "Add my one rule",
+          "text": "Every role gets the same rule: it can read and draft anything, but it asks me before it sends, spends, or deletes. Make sure that line is in its instructions."
+        }
+      ]
+    },
+    {
+      "label": "Step 3",
+      "title": "Save it and reuse it",
+      "steps": [
+        {
+          "title": "Turn on skills",
+          "text": "Skills need file creation turned on. Click your initials in the lower left corner, then Settings > Capabilities, and turn on Code execution and file creation (the newer Settings layout calls it Create and edit files). Skills work on every Claude plan, free included."
+        },
+        {
+          "title": "Save it as a skill",
+          "text": "In the same chat, ask Claude to save the instructions as a skill file you can download. Then go to Customize > Skills, click +, then Create skill, and choose Upload a skill.",
+          "link": {
+            "href": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
+            "text": "Claude's guide: How to create custom skills"
+          }
+        },
+        {
+          "title": "Test it, then add the next role",
+          "text": "Use it on real work for a week. When it gets something wrong, fix its instructions, not just the chat. Once it works, add the next role the same way."
+        }
+      ]
+    }
+  ],
+  "offer": {
+    "label": "The CLARITY Method",
+    "headline": "Want the repeat work running itself?",
+    "card_headline": "Want the repeat work off your plate?",
+    "body": "CLARITY is my 30-day course for setting up your CRM the way a senior architect would, with AI (Claude or ChatGPT) helping along the way."
+  }
+}

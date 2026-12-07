@@ -1,0 +1,90 @@
+{
+  "slug": "board-of-advisers-prompt",
+  "keyword": "BOARD",
+  "order": 19,
+  "tag": "Claude or ChatGPT",
+  "title_main": "The Board of Advisers",
+  "title_accent": "Prompt",
+  "card_title": "The AI Board of Advisers Prompt",
+  "card_desc": "Stop getting a yes-man. Five advisers (CFO, customer, skeptic, operator and future you) argue it out, then a chair makes the call.",
+  "meta_title": "The AI Board of Advisers Prompt for Big Business Decisions (Free) | Olivia Porter",
+  "meta_description": "A copy and paste prompt for Claude or ChatGPT. Five advisers weigh your decision (CFO, customer, skeptic, operator and future you), then a chair makes the call and gives you one next step.",
+  "sub": "AI tends to agree with you. This prompt gives it five advisers who push back, then a chair who makes the call.",
+  "checklist": false,
+  "intro": [
+    "Here's my board of advisers prompt. I use it for the big calls: hiring, pricing, a new offer, or a big software buy.",
+    "It works in Claude or ChatGPT. Most of the work is you filling in your numbers."
+  ],
+  "sections": [
+    {
+      "label": "Step 1",
+      "title": "Set up the board",
+      "steps": [
+        {
+          "title": "Paste this into a new chat",
+          "text": "Open Claude or ChatGPT and start a new chat. Paste this in, then replace the bracket at the bottom with your decision and any numbers you know.",
+          "prompt": "You are my board of advisers. I own a small business and I have a decision to make. Answer as 5 advisers, one at a time, a short paragraph each. Don't agree with me just to be nice.\n\n1. CFO: what does it cost, what does it return, and what happens to my cash?\n2. Customer: would my customers notice this or pay for it? Why or why not?\n3. Skeptic: look only for how this fails. Be blunt.\n4. Operator: who does the work, how many hours a week, and what breaks?\n5. Future me: a year from now, does this give me time back or take more of it?\n\nThen act as the chair. Weigh all 5, make the call (yes, no, or not yet), and give me one next step for Monday morning. Never use em dashes.\n\nMy decision: [describe it, with the numbers you know]"
+        },
+        {
+          "title": "Give it real numbers",
+          "text": "The CFO and operator answers are only as good as your numbers. Add what it costs, what you'd charge, how many hours a week it takes, and how much cash you have to work with. Rough numbers are fine. Leave out client names and anything private.",
+          "link": {
+            "href": "/free/never-paste-list/",
+            "text": "Leave out anything on my never-paste list"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Step 2",
+      "title": "Read the verdict",
+      "steps": [
+        {
+          "title": "Read all 5 before the chair",
+          "text": "Read every adviser, not just the chair's call. The skeptic often finds the thing you were avoiding."
+        },
+        {
+          "title": "Push back",
+          "text": "Don't take the first answer. Ask a follow-up in the same chat:",
+          "prompt": "What would have to be true for the answer to be yes? And what's the cheapest way to test it before I commit?"
+        },
+        {
+          "title": "Do the one next step",
+          "text": "The chair gives you one next step for Monday morning. Put it on your calendar before you close the chat."
+        }
+      ]
+    },
+    {
+      "label": "Step 3",
+      "title": "Make it a habit",
+      "steps": [
+        {
+          "title": "Save it so you don't retype it",
+          "text": "Keep the prompt in a note you can copy from. Or put it in a project called Board. In Claude, create the project, click Set project instructions, paste the prompt in, and save. In ChatGPT, click New project in the sidebar, then ••• > Project settings, and paste it into the instructions. Then every new chat in that project starts with your board ready. Just type your decision."
+        },
+        {
+          "title": "Buying software?",
+          "text": "If your decision is a new tool, answer my 3 questions first. Then bring the answers to your board.",
+          "link": {
+            "href": "/free/pick-an-ai-tool/",
+            "text": "Get the 3 questions to ask before you pick an AI tool"
+          }
+        },
+        {
+          "title": "Where the idea comes from",
+          "text": "It's based on Andrej Karpathy's LLM Council, where several AI models answer, review each other, and a chair model gives the final answer. This version runs the idea as 5 roles in one chat, so there's nothing to set up.",
+          "link": {
+            "href": "https://github.com/karpathy/llm-council",
+            "text": "Karpathy's LLM Council on GitHub"
+          }
+        }
+      ]
+    }
+  ],
+  "offer": {
+    "label": "The CLARITY Method",
+    "headline": "Want AI working inside your business, not just talking about it?",
+    "card_headline": "Ready to put AI to work in your business?",
+    "body": "CLARITY is my 30-day course for setting up your CRM the way a senior architect would, with AI (Claude or ChatGPT) helping along the way."
+  }
+}

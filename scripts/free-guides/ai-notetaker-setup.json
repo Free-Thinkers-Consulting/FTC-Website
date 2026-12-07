@@ -1,0 +1,92 @@
+{
+  "slug": "ai-notetaker-setup",
+  "keyword": "RECAP",
+  "order": 23,
+  "tag": "Fathom + your CRM",
+  "title_main": "How I Set Up My",
+  "title_accent": "AI Notetaker",
+  "card_title": "How I Set Up My AI Notetaker",
+  "card_desc": "My Fathom setup: it joins every call, writes the summary and action items, and sends the notes to your CRM.",
+  "meta_title": "How to Set Up an AI Notetaker (Fathom) for Sales Calls (Free Guide) | Olivia Porter",
+  "meta_description": "How I set up Fathom so it joins every Zoom, Google Meet or Teams call, writes the summary and action items, and syncs notes to HubSpot or Salesforce. Plus what to say before you record.",
+  "sub": "I have Fathom on every call. It takes the notes and pulls out the action items, so I can actually listen.",
+  "checklist": false,
+  "intro": [
+    "Here's how I set up my AI notetaker. I use Fathom.",
+    "Set it up once. After that, it joins your calls on its own."
+  ],
+  "sections": [
+    {
+      "label": "Step 1",
+      "title": "Set it up once",
+      "steps": [
+        {
+          "title": "Sign up with your work calendar",
+          "text": "Go to fathom.ai and create your account. Connect the Google or Microsoft calendar you use for calls, so Fathom can see your meetings.",
+          "link": {
+            "href": "https://fathom.ai",
+            "text": "Go to Fathom"
+          }
+        },
+        {
+          "title": "Connect your call app",
+          "text": "Fathom works with Zoom, Google Meet and Microsoft Teams. Connect the ones you use on Fathom's Settings page."
+        },
+        {
+          "title": "Have it join every call",
+          "text": "On the same Settings page, turn on Auto-record for all meetings. Then it joins your calls on its own, so you never forget to hit record."
+        }
+      ]
+    },
+    {
+      "label": "Step 2",
+      "title": "On every call",
+      "steps": [
+        {
+          "title": "Tell people you're recording",
+          "text": "Say it at the start of the call, every time. For example: “Heads up, I record my calls so I can listen instead of taking notes. Is that okay?”"
+        },
+        {
+          "title": "Remember the billboard rule",
+          "text": "If you wouldn't put it on a billboard, don't put it in your chat. The same goes for a recorded call.",
+          "link": {
+            "href": "/free/never-paste-list/",
+            "text": "Leave out anything on my never-paste list"
+          }
+        },
+        {
+          "title": "Listen, don't type",
+          "text": "After the call, you get a summary and the action items. Check the action items against what you actually agreed before you send anything."
+        }
+      ]
+    },
+    {
+      "label": "Step 3",
+      "title": "After the call",
+      "steps": [
+        {
+          "title": "Send the notes to your CRM",
+          "text": "Fathom connects to HubSpot and Salesforce and logs the call summary on the right record, so your whole team can see what was said. CRM sync starts on Fathom's paid plans (Fathom itself is free to start), so check which plan you need.",
+          "link": {
+            "href": "https://www.fathom.ai/integrations-crm",
+            "text": "Fathom's CRM integrations"
+          }
+        },
+        {
+          "title": "Draft the follow-up",
+          "text": "Copy the summary and action items into Claude or ChatGPT with my follow-up email prompt.",
+          "link": {
+            "href": "/free/follow-up-email-prompt/",
+            "text": "Get the follow-up email prompt"
+          }
+        }
+      ]
+    }
+  ],
+  "offer": {
+    "label": "The CLARITY Method",
+    "headline": "Want your calls, notes and next steps in one place?",
+    "card_headline": "Want every next step in your CRM?",
+    "body": "CLARITY is my 30-day course for setting up your CRM the way a senior architect would, with AI (Claude or ChatGPT) helping along the way."
+  }
+}

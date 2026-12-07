@@ -1,0 +1,121 @@
+{
+  "slug": "claude-setup-checklist",
+  "keyword": "SETUP",
+  "order": 21,
+  "tag": "Claude",
+  "title_main": "The One Afternoon",
+  "title_accent": "Claude Setup",
+  "card_title": "My One Afternoon Claude Setup Checklist",
+  "card_desc": "Four hours, four steps: the desktop app and your preferences, your tools connected, one project for your business, and your first skill.",
+  "meta_title": "The One Afternoon Claude Setup Checklist for Business Owners (Free) | Olivia Porter",
+  "meta_description": "Set up Claude for your business in one afternoon: install the desktop app, add your preferences, connect Gmail, Calendar and your CRM, build one project, and turn your most repeated task into a skill.",
+  "sub": "Most owners never get past the chat box. Give it one afternoon and Claude knows your business, sees your week, and does your repeat work.",
+  "checklist": false,
+  "intro": [
+    "Here's my one afternoon Claude setup checklist. Four hours, one step per hour.",
+    "Menu names move around sometimes. If you can't find one, search for it in Settings."
+  ],
+  "sections": [
+    {
+      "label": "Hour 1",
+      "title": "Get the app and tell it about you",
+      "steps": [
+        {
+          "title": "Download the desktop app",
+          "text": "Get the Claude desktop app for Mac or Windows and sign in.",
+          "link": {
+            "href": "https://claude.com/download",
+            "text": "Download Claude"
+          }
+        },
+        {
+          "title": "Add your preferences",
+          "text": "Click your initials in the lower left corner, then Settings, then Your Claude. Under Instructions, tell it what your business does, who your clients are, and how you write. These apply to every chat. Here's a starter. Fill in the brackets:",
+          "prompt": "I run [business name], which helps [who you serve] with [what you do]. My clients are usually [describe them]. When you write for me, keep it short, warm and direct, in plain English. If you need more detail, ask me a question instead of guessing. Never use em dashes."
+        }
+      ]
+    },
+    {
+      "label": "Hour 2",
+      "title": "Connect your tools",
+      "steps": [
+        {
+          "title": "Connect Gmail and Google Calendar",
+          "text": "Go to Customize > Connectors and click + next to Connectors. Pick Gmail, click Connect, and sign in. Do the same for Google Calendar. On a Team or Enterprise plan, an owner may need to turn connectors on first.",
+          "link": {
+            "href": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+            "text": "Claude's guide: Use connectors"
+          }
+        },
+        {
+          "title": "Add your CRM if it's listed",
+          "text": "Search the connector directory for your CRM. HubSpot, Zoho CRM and monday.com are all in it.",
+          "link": {
+            "href": "https://claude.com/connectors",
+            "text": "Search Claude's connector directory"
+          }
+        },
+        {
+          "title": "Test it",
+          "text": "In a new chat, ask:",
+          "prompt": "What's on my calendar this week and what do I need to prep?"
+        }
+      ]
+    },
+    {
+      "label": "Hour 3",
+      "title": "Build one project for your business",
+      "steps": [
+        {
+          "title": "Create the project",
+          "text": "Click Projects in the left sidebar, then + New Project, and name it after your business. Projects work on every plan, including free."
+        },
+        {
+          "title": "Upload what a new hire would need",
+          "text": "Add your SOPs, your offer, your pricing and your FAQs to the project knowledge panel.",
+          "link": {
+            "href": "/free/never-paste-list/",
+            "text": "Before you upload: my never-paste list"
+          }
+        },
+        {
+          "title": "Set project instructions",
+          "text": "Click Set project instructions. Tell it to use these files for any facts about your offer, pricing or process, and to say so when the answer isn't in the files.",
+          "link": {
+            "href": "/free/claude-starter-prompts/",
+            "text": "Get my 3 starter prompts for Claude"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Hour 4",
+      "title": "Turn your top repeat task into a skill",
+      "steps": [
+        {
+          "title": "Pick the task you repeat most",
+          "text": "Writing proposals, prepping calls, answering the same customer question. Pick one you do every week."
+        },
+        {
+          "title": "Turn on skills",
+          "text": "Skills need file creation turned on. Click your initials in the lower left corner, then Settings > Capabilities, and turn on Code execution and file creation (the newer Settings layout calls it Create and edit files). Skills work on every Claude plan, free included."
+        },
+        {
+          "title": "Ask Claude to build it",
+          "text": "Start a new chat, explain how you do the task step by step, then ask the line below. Answer its questions. When it gives you the skill file, go to Customize > Skills, click +, then Create skill, and choose Upload a skill.",
+          "prompt": "Help me turn this into a skill.",
+          "link": {
+            "href": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
+            "text": "Claude's guide: How to create custom skills"
+          }
+        }
+      ]
+    }
+  ],
+  "offer": {
+    "label": "The CLARITY Method",
+    "headline": "Want Claude working from your real customer data?",
+    "card_headline": "Want Claude working from real data?",
+    "body": "CLARITY is my 30-day course for setting up your CRM the way a senior architect would, with AI (Claude or ChatGPT) helping along the way."
+  }
+}
