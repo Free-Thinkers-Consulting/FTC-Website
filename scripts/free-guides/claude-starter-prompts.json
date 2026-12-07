@@ -22,7 +22,13 @@
       "steps": [
         {
           "title": "Create a project for your business",
-          "text": "On your computer, open the Claude desktop app or go to claude.ai. Click Projects in the left sidebar, then + New Project, and name it after your business. Projects work on every plan, including free (free accounts get up to 5)."
+          "text": "On your computer, open the Claude desktop app or go to claude.ai. Click Projects in the left sidebar, then + New Project, and name it after your business. Projects work on every plan, including free (free accounts get up to 5).",
+          "links": [
+            {
+              "href": "https://claude.ai/projects",
+              "text": "Open your Claude projects"
+            }
+          ]
         },
         {
           "title": "Upload everything about your business",
@@ -58,11 +64,17 @@
       "steps": [
         {
           "title": "Connect your calendar and email",
-          "text": "In Claude, go to Customize > Connectors and click + next to Connectors. Pick Google Calendar, click Connect, and sign in to give Claude access. Add Gmail and Google Drive the same way, plus your CRM if it's in the directory. On Microsoft 365 instead of Google? Check the directory for it. On a Team or Enterprise plan, an owner may need to turn connectors on first.",
+          "text": "In Claude, go to Customize > Connectors and click + next to Connectors. Pick Google Calendar, click Connect, and sign in to give Claude access. Add Gmail and Google Drive the same way, plus your CRM if it's in the directory. On Microsoft 365 instead of Google? Claude has a Microsoft 365 connector on every plan. On a work account, your IT admin may need to approve it. On a Team or Enterprise plan, an owner may need to turn connectors on first.",
           "link": {
             "href": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
             "text": "Claude's guide: Use connectors"
-          }
+          },
+          "links": [
+            {
+              "href": "https://claude.ai/customize/connectors",
+              "text": "Open your Claude connectors"
+            }
+          ]
         },
         {
           "title": "Turn them on in your chat",
@@ -86,7 +98,7 @@
       "steps": [
         {
           "title": "Ask for a checklist",
-          "text": "In any chat, ask the prompt below. Even better, ask it inside your business project from Prompt 1, so Claude builds it from your real process.",
+          "text": "In any chat, ask the prompt below. Even better, ask it inside your business project from Prompt 1, so Claude builds it from your real process. If it doesn't build one, check that Create and edit files (or Code execution and file creation) is on in Settings > Capabilities.",
           "prompt": "Build me a client onboarding checklist for [your business] as an interactive checklist I can share with my team."
         },
         {
@@ -100,7 +112,27 @@
         },
         {
           "title": "Share it with your team",
-          "text": "When it looks right, open the checklist, click Share, and choose Anyone with the link. Most shared checklists open without a Claude account. On Team and Enterprise plans, sharing stays inside your company unless an owner allows outside links."
+          "text": "When it looks right, open the checklist on the web or in the desktop app (you can't change sharing from the phone app). Click Share, and under Who has access choose Anyone with the link. That option is on paid plans; on the free plan you'll see Publish instead. Most shared checklists open without a Claude account. On Team and Enterprise plans, sharing stays inside your company unless an owner turns on outside sharing.",
+          "links": [
+            {
+              "href": "https://support.claude.com/en/articles/9547008-share-artifacts",
+              "text": "Claude's guide: Share artifacts"
+            }
+          ]
+        },
+        {
+          "title": "What's next",
+          "text": "Ready for more? Set Claude up properly in one afternoon, or give it a job, like CFO or sales assistant.",
+          "links": [
+            {
+              "href": "/free/claude-setup-checklist/",
+              "text": "My one afternoon Claude setup checklist"
+            },
+            {
+              "href": "/free/ai-exec-team-setup/",
+              "text": "How I set up my AI exec team in Claude"
+            }
+          ]
         }
       ]
     }

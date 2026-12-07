@@ -41,19 +41,31 @@
       "steps": [
         {
           "title": "Connect Gmail and Google Calendar",
-          "text": "Go to Customize > Connectors and click + next to Connectors. Pick Gmail, click Connect, and sign in. Do the same for Google Calendar. On a Team or Enterprise plan, an owner may need to turn connectors on first.",
+          "text": "Go to Customize > Connectors and click + next to Connectors. Pick Gmail, click Connect, and sign in. Do the same for Google Calendar. On a Team or Enterprise plan, an owner may need to turn connectors on first. On Microsoft 365? Use the Microsoft 365 connector instead.",
           "link": {
             "href": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
             "text": "Claude's guide: Use connectors"
-          }
+          },
+          "links": [
+            {
+              "href": "https://claude.ai/customize/connectors",
+              "text": "Open your Claude connectors"
+            }
+          ]
         },
         {
           "title": "Add your CRM if it's listed",
-          "text": "Search the connector directory for your CRM. HubSpot, Zoho CRM and monday.com are all in it.",
+          "text": "Search the connector directory for your CRM. HubSpot, Zoho CRM and monday.com are all in it. Not listed? You can still paste contact and deal details into a chat. My call prep guide shows what to copy.",
           "link": {
             "href": "https://claude.com/connectors",
             "text": "Search Claude's connector directory"
-          }
+          },
+          "links": [
+            {
+              "href": "/free/call-prep-prompt/",
+              "text": "See what to paste in from your CRM"
+            }
+          ]
         },
         {
           "title": "Test it",
@@ -68,7 +80,13 @@
       "steps": [
         {
           "title": "Create the project",
-          "text": "Click Projects in the left sidebar, then + New Project, and name it after your business. Projects work on every plan, including free."
+          "text": "Click Projects in the left sidebar, then + New Project, and name it after your business. Projects work on every plan, including free.",
+          "links": [
+            {
+              "href": "https://claude.ai/projects",
+              "text": "Open your Claude projects"
+            }
+          ]
         },
         {
           "title": "Upload what a new hire would need",
@@ -98,16 +116,28 @@
         },
         {
           "title": "Turn on skills",
-          "text": "Skills need file creation turned on. Click your initials in the lower left corner, then Settings > Capabilities, and turn on Code execution and file creation (the newer Settings layout calls it Create and edit files). Skills work on every Claude plan, free included."
+          "text": "Skills need file creation turned on. Click your initials in the lower left corner, then Settings > Capabilities, and turn on Code execution and file creation (the newer Settings layout calls it Create and edit files). Skills work on every Claude plan, free included.",
+          "links": [
+            {
+              "href": "https://claude.ai/settings/capabilities",
+              "text": "Open your Claude Capabilities settings"
+            }
+          ]
         },
         {
           "title": "Ask Claude to build it",
-          "text": "Start a new chat, explain how you do the task step by step, then ask the line below. Answer its questions. When it gives you the skill file, go to Customize > Skills, click +, then Create skill, and choose Upload a skill.",
+          "text": "Start a new chat, explain how you do the task step by step, then ask the line below. Answer its questions. When it shows you the skill file, click Save to add it to your skills. No Save button? Download the file, go to Customize > Skills, click +, then Create skill, and choose Upload a skill.",
           "prompt": "Help me turn this into a skill.",
           "link": {
             "href": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
             "text": "Claude's guide: How to create custom skills"
-          }
+          },
+          "links": [
+            {
+              "href": "https://claude.ai/customize/skills",
+              "text": "Open your Claude skills"
+            }
+          ]
         }
       ]
     }

@@ -12,7 +12,7 @@
   "sub": "I have Fathom on every call. It takes the notes and pulls out the action items, so I can actually listen.",
   "checklist": false,
   "intro": [
-    "Here's how I set up my AI notetaker. I use Fathom.",
+    "Here's how I set up my AI notetaker. I use Fathom, but any notetaker works and the steps are about the same.",
     "Set it up once. After that, it joins your calls on its own."
   ],
   "sections": [
@@ -34,7 +34,27 @@
         },
         {
           "title": "Have it join every call",
-          "text": "On the same Settings page, turn on Auto-record for all meetings. Then it joins your calls on its own, so you never forget to hit record."
+          "text": "On the same Settings page, go to Auto-Record Settings and choose All Meetings. Only want calls with people outside your company? Choose External Meetings. Then it joins your calls on its own, so you never forget to hit record.",
+          "links": [
+            {
+              "href": "https://help.fathom.video/en/articles/3239617",
+              "text": "Fathom's guide to its Settings page"
+            }
+          ]
+        },
+        {
+          "title": "Using a different notetaker?",
+          "text": "Otter and Fireflies work much the same way. Zoom, Google Meet (Take notes with Gemini) and Microsoft Teams (intelligent recap) also have notes built in on some paid plans. Whatever you use, the rest of this guide still applies.",
+          "links": [
+            {
+              "href": "https://otter.ai",
+              "text": "Otter"
+            },
+            {
+              "href": "https://fireflies.ai",
+              "text": "Fireflies"
+            }
+          ]
         }
       ]
     },
@@ -56,7 +76,7 @@
         },
         {
           "title": "Listen, don't type",
-          "text": "After the call, you get a summary and the action items. Check the action items against what you actually agreed before you send anything."
+          "text": "After the call, you get a summary and the action items (AI action items are limited on Fathom's free plan). Check the action items against what you actually agreed before you send anything."
         }
       ]
     },
@@ -66,11 +86,21 @@
       "steps": [
         {
           "title": "Send the notes to your CRM",
-          "text": "Fathom connects to HubSpot and Salesforce and logs the call summary on the right record, so your whole team can see what was said. CRM sync starts on Fathom's paid plans (Fathom itself is free to start), so check which plan you need.",
-          "link": {
-            "href": "https://www.fathom.ai/integrations-crm",
-            "text": "Fathom's CRM integrations"
-          }
+          "text": "Fathom connects to HubSpot and Salesforce and logs the call summary on the right record, so your whole team can see what was said. Fathom is free to start. Check its pricing page to see which plan covers CRM sync for your team. Using another CRM? Paste the summary onto the contact's record yourself.",
+          "links": [
+            {
+              "href": "https://help.fathom.video/en/articles/448832",
+              "text": "Fathom's guide: Connect HubSpot"
+            },
+            {
+              "href": "https://help.fathom.video/en/articles/448640",
+              "text": "Fathom's guide: Connect Salesforce"
+            },
+            {
+              "href": "https://www.fathom.ai/pricing",
+              "text": "Fathom's pricing"
+            }
+          ]
         },
         {
           "title": "Draft the follow-up",

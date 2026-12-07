@@ -93,15 +93,16 @@
         <p class="guide-section-label">Step 2</p>
         <h2>Write its instructions</h2>
         <div class="step-card" id="step-2"><p class="day-num">02</p><h3>Paste this into Claude</h3><p>Start a new chat. Pick one role from the bracket, paste this in, and answer its 5 questions.</p><div class="copy-block"><div class="copy-head"><span>Prompt</span><button type="button" class="copy-btn">Copy</button></div><pre class="copy-text">Help me set up a [CFO / marketing / sales / ops] assistant for my business. Ask me 5 questions first. Then write its instructions: what it owns, where its info lives (which files and tools), what it can do on its own, and what it must ask me before doing. Then help me save it as a skill so I can reuse it. Never use em dashes.</pre></div></div>
-        <div class="step-card" id="step-3"><p class="day-num">03</p><h3>Tell it where its info lives</h3><p>Name the files and tools it should use, like your accounting export, your CRM, or a folder of past proposals. To let it read your tools, connect them in Claude under Customize &gt; Connectors.</p><p class="step-link"><a href="/free/claude-starter-prompts/">See my starter prompts for Projects and Connectors &rarr;</a></p></div>
+        <div class="step-card" id="step-3"><p class="day-num">03</p><h3>Tell it where its info lives</h3><p>Name the files and tools it should use, like your accounting export, your CRM, or a folder of past proposals. To let it read your tools, connect them in Claude under Customize &gt; Connectors.</p><p class="step-link"><a href="/free/claude-starter-prompts/">See my starter prompts for Projects and Connectors &rarr;</a></p><p class="step-link"><a href="https://claude.ai/customize/connectors" target="_blank" rel="noopener">Open your Claude connectors &#8599;</a></p></div>
         <div class="step-card" id="step-4"><p class="day-num">04</p><h3>Add my one rule</h3><p>Every role gets the same rule: it can read and draft anything, but it asks me before it sends, spends, or deletes. Make sure that line is in its instructions.</p></div>
       </section>
       <section class="guide-section">
         <p class="guide-section-label">Step 3</p>
         <h2>Save it and reuse it</h2>
-        <div class="step-card" id="step-5"><p class="day-num">05</p><h3>Turn on skills</h3><p>Skills need file creation turned on. Click your initials in the lower left corner, then Settings &gt; Capabilities, and turn on Code execution and file creation (the newer Settings layout calls it Create and edit files). Skills work on every Claude plan, free included.</p></div>
-        <div class="step-card" id="step-6"><p class="day-num">06</p><h3>Save it as a skill</h3><p>In the same chat, ask Claude to save the instructions as a skill file you can download. Then go to Customize &gt; Skills, click +, then Create skill, and choose Upload a skill.</p><p class="step-link"><a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" target="_blank" rel="noopener">Claude&#x27;s guide: How to create custom skills &#8599;</a></p></div>
-        <div class="step-card" id="step-7"><p class="day-num">07</p><h3>Test it, then add the next role</h3><p>Use it on real work for a week. When it gets something wrong, fix its instructions, not just the chat. Once it works, add the next role the same way.</p></div>
+        <div class="step-card" id="step-5"><p class="day-num">05</p><h3>Turn on skills</h3><p>Skills need file creation turned on. Click your initials in the lower left corner, then Settings &gt; Capabilities, and turn on Code execution and file creation (the newer Settings layout calls it Create and edit files). Skills work on every Claude plan, free included.</p><p class="step-link"><a href="https://claude.ai/settings/capabilities" target="_blank" rel="noopener">Open your Claude Capabilities settings &#8599;</a></p></div>
+        <div class="step-card" id="step-6"><p class="day-num">06</p><h3>Save it as a skill</h3><p>In the same chat, ask Claude to turn the instructions into a skill. When it shows you the skill file, click Save on the file to add it to your skills. No Save button? Download the file, go to Customize &gt; Skills, click +, then Create skill, and choose Upload a skill.</p><p class="step-link"><a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" target="_blank" rel="noopener">Claude&#x27;s guide: How to create custom skills &#8599;</a></p><p class="step-link"><a href="https://claude.ai/customize/skills" target="_blank" rel="noopener">Open your Claude skills &#8599;</a></p></div>
+        <div class="step-card" id="step-7"><p class="day-num">07</p><h3>Using ChatGPT instead?</h3><p>Use a project. Hover over Projects in the sidebar and click +, name it after the role, then open ••• &gt; Project settings and paste the instructions in. Every new chat in that project starts as that assistant.</p></div>
+        <div class="step-card" id="step-8"><p class="day-num">08</p><h3>Test it, then add the next role</h3><p>Use it on real work for a week. When it gets something wrong, fix its instructions, not just the chat. Once it works, add the next role the same way.</p></div>
       </section>
       <p class="guide-sign">Olivia Porter &middot; Founder, Free Thinkers Consulting</p>
     </article>
@@ -209,7 +210,7 @@
   </script>
   <script>
     (function () {
-      var SLUG = "ai-exec-team-setup", TOTAL = 7, CHECKLIST = false;
+      var SLUG = "ai-exec-team-setup", TOTAL = 8, CHECKLIST = false;
       var DELAY = 25 * 1000, SCROLL = 35 / 100;
       function track(name, extra) {
         try { if (window.gtag) gtag("event", name, Object.assign({ guide: SLUG }, extra || {})); } catch (err) {}

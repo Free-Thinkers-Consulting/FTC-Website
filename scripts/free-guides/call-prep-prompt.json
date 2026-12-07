@@ -30,7 +30,7 @@
         },
         {
           "title": "Option B: paste it in",
-          "text": "No connector for your CRM? Open the contact and copy these into the chat, under the prompt. This works in ChatGPT too. (Using ChatGPT with HubSpot? ChatGPT's Sales plugin can connect to it. Look under Settings > Plugins.)",
+          "text": "No connector for your CRM? Open the contact and copy these into the chat, under the prompt. This works in ChatGPT too. (Using ChatGPT with HubSpot? HubSpot has its own ChatGPT plugin. Look under Settings > Plugins.)",
           "list": [
             "Their name, title and company.",
             "The deal: stage, amount and expected close date.",
@@ -40,7 +40,13 @@
           "link": {
             "href": "/free/never-paste-list/",
             "text": "Leave out anything on my never-paste list"
-          }
+          },
+          "links": [
+            {
+              "href": "https://openai.com/business/plugins/hubspot/",
+              "text": "HubSpot's plugin for ChatGPT"
+            }
+          ]
         }
       ]
     },
@@ -59,11 +65,17 @@
         },
         {
           "title": "Save it so you don't retype it",
-          "text": "Keep the prompt in a note you can copy from. Or put it in a project called Call Prep. In Claude, create the project, click Set project instructions, paste the prompt in, and save. In ChatGPT, click New project in the sidebar, then ••• > Project settings, and paste it into the instructions. Then every call is a new chat in that project. Just type the name and company."
+          "text": "Keep the prompt in a note you can copy from. Or put it in a project called Call Prep. In Claude, create the project, click Set project instructions, paste the prompt in, and save. In ChatGPT, hover over Projects in the sidebar and click +, then open ••• > Project settings, and paste it into the instructions. Then every call is a new chat in that project. Just type the name and company."
         },
         {
           "title": "Walk in ready",
-          "text": "Keep the answer open during the call. Use the 3 questions, and book the next step before you hang up."
+          "text": "Keep the answer open during the call. Use the 3 questions, and book the next step before you hang up.",
+          "links": [
+            {
+              "href": "/free/sales-roleplay-prompt/",
+              "text": "Big call? Practice it out loud first"
+            }
+          ]
         }
       ]
     },

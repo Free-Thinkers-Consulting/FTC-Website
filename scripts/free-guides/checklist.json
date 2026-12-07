@@ -27,7 +27,7 @@
       "label": "Week 1 · Days 1 to 7",
       "title": "Find where your time goes",
       "steps": [
-        {"title": "Start a time log", "text": "Write down where every 15 minutes of your day goes. A spreadsheet or a notebook is fine. Keep it going all week."},
+        {"title": "Start a time log", "text": "Write down where every 15 minutes of your day goes. A spreadsheet or a notebook is fine. Keep it going all week.", "link": {"href": "/free/where-did-my-week-go/", "text": "See how to set up your 15-minute time log"}},
         {"title": "List what depends on you", "text": "Write down everything that waits on you: approvals, sales decisions, customer questions, admin work."},
         {"title": "Pick one source of truth", "text": "Decide which system holds your customers, deals, and follow-ups. That's your CRM. Not your inbox, not a spreadsheet."},
         {"title": "Write your CRM's three jobs", "text": "Write down the three things your CRM actually needs to do. For example: track leads, manage follow-ups, and show which deals are about to close. Start there."},
@@ -66,12 +66,12 @@
       "label": "Week 4 · Days 22 to 28",
       "title": "Bring in AI",
       "steps": [
-        {"title": "Pick one AI tool", "text": "Pick one AI tool and stick with it for a month. ChatGPT, Claude, Gemini, whichever you already use."},
-        {"title": "Write your never-paste list", "text": "Passwords and logins. Bank, card, and tax ID numbers. Client data you're not authorized to share. Employee HR details. If you wouldn't put it on a billboard, don't put it in your chat."},
-        {"title": "Teach it your business", "text": "Tell it about your business before you ask it anything. Give it six things:", "list": ["Who your customer is", "What you sell and what it costs", "Three emails you wrote yourself", "Your process, step by step", "The questions customers always ask, with your answers", "What you never want it to say"]},
-        {"title": "Save three weekly prompts", "text": "Write prompts for three tasks you do every week and save them. Add this line to each one: \"Ask me questions before you answer.\""},
-        {"title": "Connect AI to your tools", "text": "Connect your AI to your email, calendar, and CRM. Only share customer data with a tool your company has approved for it. Otherwise strip out names and sensitive info first."},
-        {"title": "Hand it one real task", "text": "Paste in messy call notes and use the prompt below. Check the work before you put it in your CRM.", "prompt": "Here are my notes from a sales call. Give me:\n1. A 3-line summary\n2. The customer's main problem\n3. The next step, with a date\n4. Any risks to the deal\n\nAsk me questions before you answer.\n\n[paste your notes here]"},
+        {"title": "Pick one AI tool", "text": "Pick one AI tool and stick with it for a month. ChatGPT, Claude, Gemini, whichever you already use.", "link": {"href": "/free/pick-an-ai-tool/", "text": "Get my 3 questions to ask before you pick an AI tool"}},
+        {"title": "Write your never-paste list", "text": "Passwords and logins. Bank, card, and tax ID numbers. Client data you're not authorized to share. Employee HR details. If you wouldn't put it on a billboard, don't put it in your chat.", "link": {"href": "/free/never-paste-list/", "text": "See my full never-paste list"}},
+        {"title": "Teach it your business", "text": "Tell it about your business before you ask it anything. Give it six things:", "list": ["Who your customer is", "What you sell and what it costs", "Three emails you wrote yourself", "Your process, step by step", "The questions customers always ask, with your answers", "What you never want it to say"], "link": {"href": "/free/claude-starter-prompts/", "text": "See how to teach Claude your business with a project"}},
+        {"title": "Save three weekly prompts", "text": "Write prompts for three tasks you do every week and save them. Add this line to each one: \"Ask me questions before you answer.\"", "link": {"href": "/free/ai-prompt-hacks/", "text": "Get my 5 prompt hacks that actually work"}},
+        {"title": "Connect AI to your tools", "text": "Connect your AI to your email, calendar, and CRM. Only share customer data with a tool your company has approved for it. Otherwise strip out names and sensitive info first.", "links": [{"href": "/free/claude-setup-checklist/", "text": "Using Claude? See how I connect Gmail, Calendar and my CRM"}, {"href": "/free/chatgpt-settings/", "text": "Using ChatGPT? See where to connect your apps"}]},
+        {"title": "Hand it one real task", "text": "Paste in messy call notes and use the prompt below. Check the work before you put it in your CRM.", "prompt": "Here are my notes from a sales call. Give me:\n1. A 3-line summary\n2. The customer's main problem\n3. The next step, with a date\n4. Any risks to the deal\n\nAsk me questions before you answer.\n\n[paste your notes here]", "link": {"href": "/free/follow-up-email-prompt/", "text": "Then turn the notes into a follow-up email"}},
         {"title": "Triage your inbox", "text": "Sort your inbox into three groups: needs a decision from you, can be delegated, can be handled by an automation. Let AI summarize and draft replies, with the right privacy controls."}
       ]
     },
@@ -79,7 +79,7 @@
       "label": "Days 29 and 30",
       "title": "Protect the time you got back",
       "steps": [
-        {"title": "Build one morning dashboard", "text": "Build one dashboard you check every morning:", "list": ["New leads", "Leads that still need follow-up", "Deals expected to close", "Overdue client work", "Invoices that need attention"]},
+        {"title": "Build one morning dashboard", "text": "Build one dashboard you check every morning:", "list": ["New leads", "Leads that still need follow-up", "Deals expected to close", "Overdue client work", "Invoices that need attention"], "link": {"href": "/free/pipeline-questions/", "text": "See the 4 things I put on my Monday pipeline dashboard"}},
         {"title": "Block the time you got back", "text": "Put the hours you got back on your calendar. More time doesn't mean more work. Then ask: if I stepped away for 7 days, would leads still get followed up and deals still move forward? Whatever stops is next month's list."}
       ]
     }

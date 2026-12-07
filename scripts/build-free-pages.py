@@ -152,13 +152,14 @@ def guide_page(g):
                 body += (f'<div class="copy-block"><div class="copy-head"><span>Prompt</span>'
                          f'<button type="button" class="copy-btn">Copy</button></div>'
                          f'<pre class="copy-text">{e(st["prompt"])}</pre></div>')
-            if st.get("link"):
-                href = st["link"]["href"]
+            # "link" is one link; "links" is a list of them. Both may be used.
+            for ln in ([st["link"]] if st.get("link") else []) + st.get("links", []):
+                href = ln["href"]
                 if href.startswith("/"):  # page on this site: same tab
-                    body += f'<p class="step-link"><a href="{e(href)}">{e(st["link"]["text"])} &rarr;</a></p>'
+                    body += f'<p class="step-link"><a href="{e(href)}">{e(ln["text"])} &rarr;</a></p>'
                 else:
                     body += (f'<p class="step-link"><a href="{e(href)}" target="_blank" rel="noopener">'
-                             f'{e(st["link"]["text"])} &#8599;</a></p>')
+                             f'{e(ln["text"])} &#8599;</a></p>')
             done = ""
             if g.get("checklist"):
                 done = (f'<label class="step-done"><input type="checkbox" data-step="{n}" /> '

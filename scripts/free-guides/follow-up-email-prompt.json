@@ -21,7 +21,13 @@
       "steps": [
         {
           "title": "Grab 2 or 3 emails you've already sent",
-          "text": "Find a few follow-up emails you sent that sounded like you. Copy them into a note. You'll paste them in with the prompt so the AI matches your style, not a generic one. If you use a Claude or ChatGPT project, add them to the project's files once and you're done."
+          "text": "Find a few follow-up emails you sent that sounded like you. Copy them into a note. You'll paste them in with the prompt so the AI matches your style, not a generic one. If you use a Claude or ChatGPT project, add them to the project's files once and you're done.",
+          "links": [
+            {
+              "href": "/free/claude-starter-prompts/",
+              "text": "How to set up a Claude project"
+            }
+          ]
         }
       ]
     },
@@ -36,12 +42,24 @@
             "What you talked about.",
             "What you agreed.",
             "Who's doing what, and by when."
+          ],
+          "links": [
+            {
+              "href": "/free/ai-notetaker-setup/",
+              "text": "No notetaker yet? See how I set up mine"
+            }
           ]
         },
         {
           "title": "Paste them into Claude or ChatGPT with this prompt",
           "text": "Start a new chat. Paste your notes and your sample emails in, fill in the name, and add this:",
-          "prompt": "Write a follow-up email to [name] from these call notes. Thank them for one specific thing they said. List the next steps we agreed on with who owns each one and the date. Under 150 words. Sound like me: warm, direct, no fluff. Match the style of my sample emails. Never use em dashes."
+          "prompt": "Write a follow-up email to [name] from these call notes. Thank them for one specific thing they said. List the next steps we agreed on with who owns each one and the date. Under 150 words. Sound like me: warm, direct, no fluff. Match the style of my sample emails. Never use em dashes.",
+          "links": [
+            {
+              "href": "/free/never-paste-list/",
+              "text": "Leave out anything on my never-paste list"
+            }
+          ]
         },
         {
           "title": "Check every next step",
@@ -53,7 +71,17 @@
         },
         {
           "title": "Log it in your CRM",
-          "text": "Paste the email and next steps onto the contact's record. If your CRM gives you a BCC address for logging emails, add it when you send and it's logged for you."
+          "text": "Paste the email and next steps onto the contact's record. If your CRM gives you a BCC address for logging emails, add it when you send and it's logged for you.",
+          "links": [
+            {
+              "href": "https://knowledge.hubspot.com/connected-email/log-email-in-your-crm-with-the-bcc-or-forwarding-address",
+              "text": "HubSpot's guide: Log emails with the BCC address"
+            },
+            {
+              "href": "https://help.salesforce.com/s/articleView?language=en_US&id=sales.email_my_email_2_sfdc_using.htm",
+              "text": "Salesforce's guide: Email to Salesforce"
+            }
+          ]
         }
       ]
     },

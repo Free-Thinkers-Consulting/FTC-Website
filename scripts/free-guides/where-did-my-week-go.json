@@ -29,17 +29,39 @@
             "Column C is optional notes, like “interrupted” or “waiting on someone.”",
             "Set a 15-minute timer and restart it every time it goes off. Write down what you actually did, not what you planned, including email, meetings and breaks.",
             "Missed a few? Fill them in from memory as soon as you notice, and keep going."
+          ],
+          "links": [
+            {
+              "href": "https://sheets.new",
+              "text": "Start a new Google Sheet"
+            },
+            {
+              "href": "https://excel.new",
+              "text": "Start a new Excel file"
+            }
           ]
         },
         {
           "title": "Paste it into Claude or ChatGPT with this prompt",
           "text": "At the end of the week, upload the file (in Google Sheets, go to File > Download > Microsoft Excel), or copy and paste each day's rows. Then add this:",
-          "prompt": "Here is how I spent my week, tracked in 15-minute blocks. First, group similar blocks together and total the hours for each task. Then sort every task into 3 lists: delegate (someone else could do it), automate (a tool or AI could do it), or drop (it doesn't need doing). For each one say why in one line. Then tell me the one thing to hand off first and how."
+          "prompt": "Here is how I spent my week, tracked in 15-minute blocks. First, group similar blocks together and total the hours for each task. Then sort every task into 3 lists: delegate (someone else could do it), automate (a tool or AI could do it), or drop (it doesn't need doing). For each one say why in one line. Then tell me the one thing to hand off first and how.",
+          "links": [
+            {
+              "href": "/free/never-paste-list/",
+              "text": "Leave out anything on my never-paste list"
+            }
+          ]
         },
         {
           "title": "Hand one thing off",
           "text": "Pick one thing and hand it off this week. Don't try to do more than one. Really work with Claude or ChatGPT to figure out how to automate it, or who you can hand it off to. Stay in the same chat and ask:",
-          "prompt": "Let's work on [the task]. Ask me questions one at a time until you understand exactly how I do it today. Then give me either the steps to automate it with the tools I already use, or a short hand-off guide I can give to someone else."
+          "prompt": "Let's work on [the task]. Ask me questions one at a time until you understand exactly how I do it today. Then give me either the steps to automate it with the tools I already use, or a short hand-off guide I can give to someone else.",
+          "links": [
+            {
+              "href": "/free/pick-an-ai-tool/",
+              "text": "Automating it? Ask my 3 questions before you buy a tool"
+            }
+          ]
         }
       ]
     }

@@ -23,7 +23,17 @@
         {
           "title": "Paste this into a new chat",
           "text": "Open the Claude app on your phone and start a new chat. Paste this in, fill in the 4 brackets, and send it.",
-          "prompt": "You're a skeptical [type of buyer] at a [type of company]. I'm selling [your offer] for [price]. Push back hard on price, timing, and whether I can deliver. Don't make it easy. When I say stop, score me: what landed, what didn't, and the one thing to fix before my real call."
+          "prompt": "You're a skeptical [type of buyer] at a [type of company]. I'm selling [your offer] for [price]. Push back hard on price, timing, and whether I can deliver. Don't make it easy. When I say stop, score me: what landed, what didn't, and the one thing to fix before my real call.",
+          "links": [
+            {
+              "href": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+              "text": "Get the Claude app for iPhone"
+            },
+            {
+              "href": "https://play.google.com/store/apps/details?id=com.anthropic.claude",
+              "text": "Get the Claude app for Android"
+            }
+          ]
         },
         {
           "title": "Use a type, not a name",
@@ -45,6 +55,14 @@
           "link": {
             "href": "https://support.claude.com/en/articles/11101966-use-voice-mode",
             "text": "How voice mode works"
+          }
+        },
+        {
+          "title": "Using ChatGPT instead?",
+          "text": "The same prompt works in ChatGPT. On your phone, tap the Voice icon in the message bar. On the web, click Start Voice in the message box. Voice is on the free plan too, with a time limit.",
+          "link": {
+            "href": "https://help.openai.com/en/articles/8400625-voice-mode-faq",
+            "text": "OpenAI's guide: Voice mode"
           }
         },
         {

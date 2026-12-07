@@ -35,7 +35,13 @@
       "steps": [
         {
           "title": "Track one week",
-          "text": "If you're not sure where your time goes, write it down for one week: the task, how long it took, and how often you did it. Rough is fine."
+          "text": "If you're not sure where your time goes, write it down for one week: the task, how long it took, and how often you did it. Rough is fine.",
+          "links": [
+            {
+              "href": "/free/where-did-my-week-go/",
+              "text": "Use my 15-minute time log"
+            }
+          ]
         },
         {
           "title": "Score your top 5",
@@ -50,7 +56,7 @@
         {
           "title": "Or let AI sort it for you",
           "text": "Paste your week into Claude or ChatGPT with this:",
-          "prompt": "Here's how I spent my week: [paste your list]. Group it into tasks and total the hours for each. Rank the top 5 by hours. Then score each one from 1 to 5 on how repetitive it is, how clear the steps are, and how low the risk of a mistake is. Tell me which one to hand to AI first and why."
+          "prompt": "Here's how I spent my week: [paste your list]. Group it into tasks and total the hours for each. Take the top 5 by hours. Score each one from 1 to 5 on hours (more hours scores higher), how repetitive it is, how clear the steps are, and how low the risk of a mistake is, then add up the scores. Tell me which one to hand to AI first and why."
         }
       ]
     },
@@ -101,6 +107,12 @@
             "You can try it on your real task before you pay.",
             "You know who on your team owns it and checks its work.",
             "You can get your data out if you leave."
+          ],
+          "links": [
+            {
+              "href": "/free/board-of-advisers-prompt/",
+              "text": "Run the decision past my AI board of advisers"
+            }
           ]
         }
       ]

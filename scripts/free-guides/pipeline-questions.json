@@ -28,7 +28,18 @@
             "Stage",
             "Amount",
             "Close date",
-            "Last activity date"
+            "Last activity date",
+            "Date it entered its current stage, if your CRM tracks it (some show days in stage instead; in HubSpot it needs a Professional plan)"
+          ],
+          "links": [
+            {
+              "href": "https://knowledge.hubspot.com/import-and-export/export-records",
+              "text": "HubSpot's guide: Export your records"
+            },
+            {
+              "href": "https://help.salesforce.com/s/articleView?language=en_US&id=analytics.reports_export.htm&type=5",
+              "text": "Salesforce's guide: Export a report"
+            }
           ]
         },
         {
@@ -56,7 +67,7 @@
         {
           "title": "Start the chat",
           "text": "Start a new chat. Paste your deals in, fill in today's date, and add this:",
-          "prompt": "Here is my open pipeline: each deal's stage, amount, close date and last activity date. Today is [date]. I'm going to ask you questions about it one at a time. Only use the data I give you. If something is missing, say so instead of guessing."
+          "prompt": "Here is my open pipeline: each deal's stage, amount, close date, last activity date, and when it entered its current stage. Today is [date]. I'm going to ask you questions about it one at a time. Only use the data I give you. If something is missing, say so instead of guessing."
         },
         {
           "title": "Which deals went quiet?",
@@ -70,7 +81,7 @@
         },
         {
           "title": "Which deals are stuck?",
-          "text": "Next:",
+          "text": "Next. This one needs the stage date column. If you don't have it, skip to the next question:",
           "prompt": "Which deals have sat in the same stage the longest?"
         },
         {
@@ -99,11 +110,21 @@
         },
         {
           "title": "Build a Monday dashboard",
-          "text": "Salesforce and HubSpot both have dashboards built in. Put 4 things on one: open deals by stage, deals with no activity in the last 7 days, deals closing this month, and deals won this month. Check it every Monday.",
+          "text": "Salesforce and HubSpot both have dashboards. Put 4 things on one: open deals by stage, deals with no activity in the last 7 days, deals closing this month, and deals won this month. Check it every Monday. In HubSpot, building these custom reports takes a Professional plan or higher. On a free CRM, just run the 5 questions above every Monday instead.",
           "link": {
             "href": "/free/checklist/",
             "text": "Get my 30-day CRM and AI checklist"
-          }
+          },
+          "links": [
+            {
+              "href": "https://help.salesforce.com/s/articleView?language=en_US&id=dashboards_create_lex.htm",
+              "text": "Salesforce's guide: Create a dashboard"
+            },
+            {
+              "href": "https://knowledge.hubspot.com/dashboards/manage-your-dashboards",
+              "text": "HubSpot's guide: Manage dashboards"
+            }
+          ]
         }
       ]
     }

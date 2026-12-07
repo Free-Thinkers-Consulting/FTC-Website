@@ -28,7 +28,7 @@
       ],
       [
         "Outside guests change things.",
-        "By default Claude stays out of calls with people outside your company, and leaves if one joins partway through. If an owner allows outside guests, Claude takes notes but doesn't reply in the call's chat, and guests don't get the notes."
+        "On Enterprise plans, Claude stays out of calls with people outside your company by default, and leaves if one joins partway through. On Team plans it can join those calls unless an owner turns that off. When outside guests are allowed, Claude takes notes but doesn't reply in the call's chat, and guests don't get the notes. You can also set this for yourself in Settings > Capabilities > Meetings."
       ],
       [
         "Some setups can't use it yet.",
@@ -43,7 +43,13 @@
       "steps": [
         {
           "title": "Open Meetings in Claude",
-          "text": "In Claude or the Claude desktop app, go to Meetings, or go straight to claude.ai/meetings."
+          "text": "In Claude or the Claude desktop app, go to Meetings, or go straight to claude.ai/meetings.",
+          "links": [
+            {
+              "href": "https://claude.ai/meetings",
+              "text": "Open Claude Meetings"
+            }
+          ]
         },
         {
           "title": "Connect Google Calendar",
@@ -129,7 +135,13 @@
           "link": {
             "href": "/free/follow-up-email-prompt/",
             "text": "Get the follow-up email prompt"
-          }
+          },
+          "links": [
+            {
+              "href": "/free/ai-notetaker-setup/",
+              "text": "See how I set up my AI notetaker"
+            }
+          ]
         }
       ]
     }

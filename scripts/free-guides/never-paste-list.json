@@ -29,7 +29,17 @@
         },
         {
           "title": "Client names in contracts",
-          "text": "Swap in Client A, Client B before you paste. To change every name at once, use Find and replace: in Google Docs it's under Edit, and in Word it's Replace on the Home tab."
+          "text": "Swap in Client A, Client B before you paste. To change every name at once, use Find and replace: in Google Docs it's under Edit, and in Word it's Replace on the Home tab.",
+          "links": [
+            {
+              "href": "https://support.google.com/docs/answer/62754",
+              "text": "Google's guide: Find and replace"
+            },
+            {
+              "href": "https://support.microsoft.com/en-us/word/training/find-and-replace-text-in-word",
+              "text": "Microsoft's guide: Find and replace in Word"
+            }
+          ]
         },
         {
           "title": "Employee health or HR details",
@@ -63,6 +73,12 @@
             "It stays out of your chat history unless you save it.",
             "It isn't used to train models while it stays temporary, and it never creates memories.",
             "OpenAI may keep a copy for up to 30 days for safety."
+          ],
+          "links": [
+            {
+              "href": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+              "text": "OpenAI's guide: Temporary chat"
+            }
           ]
         },
         {
@@ -72,6 +88,12 @@
             "It isn't saved to your chat history or Claude's memory.",
             "It isn't used to train models, even if you've turned that setting on.",
             "Anthropic keeps it for 30 days by default. Once you close it, you can't reopen it."
+          ],
+          "links": [
+            {
+              "href": "https://support.claude.com/en/articles/12260368-use-incognito-chats",
+              "text": "Claude's guide: Incognito chats"
+            }
           ]
         },
         {

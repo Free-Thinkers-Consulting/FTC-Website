@@ -22,15 +22,25 @@
       "steps": [
         {
           "title": "Improve the model for everyone: OFF",
-          "text": "Settings > Data controls > Improve the model for everyone. Switch it off. Yes, this still matters: on Free, Plus and Pro accounts it's on by default, which lets OpenAI use your chats, and anything your connected apps pull in, to train its models.",
+          "text": "Settings > Data controls > Improve the model for everyone. Switch it off. Yes, this still matters: on Free, Plus and Pro accounts it's on by default, which lets OpenAI use your chats, and some of what your connected apps pull in, to train its models. (OpenAI says it doesn't train on what it reads from Gmail, Google Calendar or Google Drive.)",
           "list": [
             "ChatGPT Business, Enterprise and Edu workspaces aren't used for training by default.",
-            "Using Claude? Same idea. On Free, Pro and Max plans, go to Settings > Privacy and turn off the option that lets your chats be used to train models."
+            "Using Claude? Same idea. On Free, Pro and Max plans, you picked this when you signed up. Check it in Settings > Privacy and turn off Help improve our AI models."
           ],
-          "link": {
-            "href": "https://help.openai.com/en/articles/7730893-data-controls-faq",
-            "text": "OpenAI's Data Controls FAQ"
-          }
+          "links": [
+            {
+              "href": "https://chatgpt.com/settings/data-controls",
+              "text": "Open your ChatGPT data controls"
+            },
+            {
+              "href": "https://claude.ai/settings/data-privacy-controls",
+              "text": "Open your Claude privacy settings"
+            },
+            {
+              "href": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+              "text": "OpenAI's Data Controls FAQ"
+            }
+          ]
         }
       ]
     },
@@ -40,8 +50,14 @@
       "steps": [
         {
           "title": "Custom instructions",
-          "text": "Settings > Personalization. Turn on Enable customization, then fill in the Custom Instructions box. Tell it who you are, what you sell, who your clients are, and how you write. The box holds 1,500 characters on Free and Go, and 5,000 on paid plans like Plus. Here's a starter. Fill in the brackets and paste it in:",
-          "prompt": "I run [business name], which helps [who you serve] with [what you do]. My clients are usually [describe them]. When you write for me, keep it short, warm and direct, in plain English. If you need more detail, ask me a question instead of guessing. Never use em dashes."
+          "text": "Settings > Personalization. Under Custom instructions, click ChatGPT (click Enable custom instructions first if it asks), then fill in the ChatGPT instructions box. On the phone app it's Settings > Customize ChatGPT. Tell it who you are, what you sell, who your clients are, and how you write. The box holds 1,500 characters on Free and Go, and 5,000 on paid plans like Plus. Here's a starter. Fill in the brackets and paste it in:",
+          "prompt": "I run [business name], which helps [who you serve] with [what you do]. My clients are usually [describe them]. When you write for me, keep it short, warm and direct, in plain English. If you need more detail, ask me a question instead of guessing. Never use em dashes.",
+          "links": [
+            {
+              "href": "https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions",
+              "text": "OpenAI's guide: Custom instructions"
+            }
+          ]
         },
         {
           "title": "Memory",
@@ -54,11 +70,17 @@
         },
         {
           "title": "Multi-factor authentication",
-          "text": "Settings > Security and login > Multi-factor authentication (MFA). Turn it on and pick a method: an authenticator app, a push notification to a trusted device, a text message, or a passkey. Email isn't an option, so have your phone handy."
+          "text": "Settings > Security and login > Multi-factor authentication (MFA). Turn it on and pick a method: an authenticator app, a push notification to a trusted device, a text message, or a passkey. Email isn't an option, so have your phone handy.",
+          "links": [
+            {
+              "href": "https://chatgpt.com/#settings/Security",
+              "text": "Open your ChatGPT security settings"
+            }
+          ]
         },
         {
           "title": "Connected apps",
-          "text": "Settings > Plugins (older phone apps may call it Apps). Pick the app, click Install plugin, then Connect, and sign in. Start with the ones you use every day, like Google Drive, Gmail, or Outlook email and calendar, so it can work with your real files. Turn training off first (step 1), so what it reads stays out of training."
+          "text": "Settings > Plugins (very old phone apps may call it Apps). Pick the app, click Install plugin, then Connect, and sign in. Start with the ones you use every day, like Google Drive, Gmail, or Outlook email and calendar, so it can work with your real files. Turn training off first (step 1), so what it reads stays out of training."
         }
       ]
     }

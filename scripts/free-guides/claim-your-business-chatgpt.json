@@ -19,7 +19,7 @@
     "items": [
       [
         "Make sure you can claim it.",
-        "You need to own the business or be authorized to represent it. Local stores and restaurants can currently claim only an existing U.S. listing."
+        "You need to own the business or be authorized to represent it. Not every business can claim a listing yet: it depends on the type of business and where it is. Adding a brand new local listing is generally unavailable, so you'll usually claim one that already exists. Outside the U.S., some listings can be claimed with the business phone number or website domain."
       ],
       [
         "Have your paperwork handy.",
@@ -37,12 +37,27 @@
       "title": "Claim your listing",
       "steps": [
         {
+          "title": "See what ChatGPT says about you now",
+          "text": "Before you claim anything, ask ChatGPT about your business and save the answer. You'll compare it once your listing is live.",
+          "prompt": "What do you know about [business name] in [city]? Tell me what we do, who we serve, how to reach us, and where that information came from."
+        },
+        {
           "title": "Open Business Hub",
-          "text": "Sign in to ChatGPT and open Business Hub from the sidebar."
+          "text": "Sign in to ChatGPT on the web and open Business Hub from the sidebar, or use the link below.",
+          "links": [
+            {
+              "href": "https://chatgpt.com/business-hub",
+              "text": "Open ChatGPT Business Hub"
+            },
+            {
+              "href": "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt",
+              "text": "OpenAI's guide: Setting up your business on ChatGPT"
+            }
+          ]
         },
         {
           "title": "Find your business",
-          "text": "Search for your business by name, pick the listing that matches, and confirm which ChatGPT account will manage it. Someone else already claimed it? Use Dispute ownership in the listing's ••• menu."
+          "text": "Search for your business by name, pick the listing that matches, and confirm which ChatGPT account will manage it. Someone else already claimed it? Use Dispute ownership in the listing's ••• menu, if you see it. If a colleague or agency already manages it, ask them to add you."
         },
         {
           "title": "Verify it",
@@ -52,6 +67,20 @@
             "Business email: a code goes to the email address associated with your business.",
             "Website domain: ChatGPT shows you a TXT record. Log in wherever you manage your domain (like GoDaddy, Namecheap or Squarespace), open the DNS settings, and add a TXT record, copying the type, name or host, and value exactly. Then click Verify domain. DNS changes can take a while to show up.",
             "Shopify: choose Shopify store, then Connect Shopify, or start from the ChatGPT app in your Shopify admin."
+          ],
+          "links": [
+            {
+              "href": "https://www.godaddy.com/help/add-a-txt-record-19232",
+              "text": "Add a TXT record in GoDaddy"
+            },
+            {
+              "href": "https://www.namecheap.com/support/knowledgebase/article.aspx/317/2237/how-do-i-add-txtspfdkimdmarc-records-for-my-domain/",
+              "text": "Add a TXT record in Namecheap"
+            },
+            {
+              "href": "https://support.squarespace.com/hc/en-us/articles/31120980444429-Adding-TXT-records",
+              "text": "Add a TXT record in Squarespace"
+            }
           ]
         },
         {
@@ -59,8 +88,8 @@
           "text": "Review time varies. OpenAI emails you its decision, or asks for more information."
         },
         {
-          "title": "Finish the identity check",
-          "text": "Click Verify with Persona, then Continue to Persona. You need this before you can publish changes to your listing or see its insights. Once you're approved, your listing gets a blue check badge."
+          "title": "Finish the identity check, if asked",
+          "text": "If ChatGPT asks you to verify your identity, click Verify with Persona, then Continue to Persona. Some changes to your listing need this before they can go live. A blue check badge on a listing means OpenAI verified that an owner or authorized representative manages it."
         }
       ]
     },
@@ -83,7 +112,7 @@
         },
         {
           "title": "Check your insights",
-          "text": "Once you're verified, Business Hub shows read-only insights covering the last 28 days. Check back after you publish changes."
+          "text": "Once you're verified, Business Hub shows insights like how often ChatGPT mentions you, clicks to your website, and the topics people find you through. Switch between the last 7 and 28 days. You never see anyone's chats. Check back after you publish changes, and run the prompt from step 1 again."
         }
       ]
     }

@@ -48,7 +48,13 @@
           "link": {
             "href": "/free/claude-starter-prompts/",
             "text": "See my starter prompts for Projects and Connectors"
-          }
+          },
+          "links": [
+            {
+              "href": "https://claude.ai/customize/connectors",
+              "text": "Open your Claude connectors"
+            }
+          ]
         },
         {
           "title": "Add my one rule",
@@ -62,15 +68,31 @@
       "steps": [
         {
           "title": "Turn on skills",
-          "text": "Skills need file creation turned on. Click your initials in the lower left corner, then Settings > Capabilities, and turn on Code execution and file creation (the newer Settings layout calls it Create and edit files). Skills work on every Claude plan, free included."
+          "text": "Skills need file creation turned on. Click your initials in the lower left corner, then Settings > Capabilities, and turn on Code execution and file creation (the newer Settings layout calls it Create and edit files). Skills work on every Claude plan, free included.",
+          "links": [
+            {
+              "href": "https://claude.ai/settings/capabilities",
+              "text": "Open your Claude Capabilities settings"
+            }
+          ]
         },
         {
           "title": "Save it as a skill",
-          "text": "In the same chat, ask Claude to save the instructions as a skill file you can download. Then go to Customize > Skills, click +, then Create skill, and choose Upload a skill.",
+          "text": "In the same chat, ask Claude to turn the instructions into a skill. When it shows you the skill file, click Save on the file to add it to your skills. No Save button? Download the file, go to Customize > Skills, click +, then Create skill, and choose Upload a skill.",
           "link": {
             "href": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills",
             "text": "Claude's guide: How to create custom skills"
-          }
+          },
+          "links": [
+            {
+              "href": "https://claude.ai/customize/skills",
+              "text": "Open your Claude skills"
+            }
+          ]
+        },
+        {
+          "title": "Using ChatGPT instead?",
+          "text": "Use a project. Hover over Projects in the sidebar and click +, name it after the role, then open ••• > Project settings and paste the instructions in. Every new chat in that project starts as that assistant."
         },
         {
           "title": "Test it, then add the next role",

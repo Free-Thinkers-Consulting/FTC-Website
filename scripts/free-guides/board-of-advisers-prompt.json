@@ -60,7 +60,7 @@
       "steps": [
         {
           "title": "Save it so you don't retype it",
-          "text": "Keep the prompt in a note you can copy from. Or put it in a project called Board. In Claude, create the project, click Set project instructions, paste the prompt in, and save. In ChatGPT, click New project in the sidebar, then ••• > Project settings, and paste it into the instructions. Then every new chat in that project starts with your board ready. Just type your decision."
+          "text": "Keep the prompt in a note you can copy from. Or put it in a project called Board. In Claude, create the project, click Set project instructions, paste the prompt in, and save. In ChatGPT, hover over Projects in the sidebar and click +, then open ••• > Project settings, and paste it into the instructions. Then every new chat in that project starts with your board ready. Just type your decision."
         },
         {
           "title": "Buying software?",
