@@ -56,6 +56,9 @@
 .wwu-ent-card .wwu-list { padding: 0; }
 .wwu-ent-card .wwu-list li { font-size: 1.1rem; }
 .wwu-ent-card .wwu-list li + li { margin-top: 16px; }
+/* Price on request: smaller than a number, link to the contact page */
+.wwu-price.is-quote { font-size: 1.75rem; letter-spacing: -0.02em; }
+.wwu-price.is-quote a { color: inherit; text-decoration: underline; text-decoration-color: var(--purple-text); text-underline-offset: 5px; text-decoration-thickness: 2px; }
 
 /* Short left side (price and button only): sit the bullets right beside it */
 .wwu-ent-card.is-compact { grid-template-columns: auto 1fr; gap: 48px; max-width: 800px; }
