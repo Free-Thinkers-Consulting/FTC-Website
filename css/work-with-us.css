@@ -110,5 +110,6 @@
   .wwu-page .page-hero { padding: 56px 0 48px; }
   .wwu-page .section { padding: 60px 0; }
   .wwu-page .section-title { margin-bottom: 28px; }
+  .wwu-price.is-quote { font-size: 1.45rem; }
   .wwu-ent-main .btn, .wwu-cta-actions .btn { width: 100%; }
 }
