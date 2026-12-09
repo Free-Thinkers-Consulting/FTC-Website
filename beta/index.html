@@ -35,7 +35,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/styles.css?v=17" />
   <link rel="stylesheet" href="/css/updates.css?v=1" />
-  <link rel="stylesheet" href="/css/beta.css?v=1" />
+  <link rel="stylesheet" href="/css/beta.css?v=2" />
   <link rel="canonical" href="https://freethinkersconsulting.com/beta/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -47,9 +47,9 @@
     Each signup is saved by Netlify Forms (form name "beta-signup") and emailed to Olivia
     through a Netlify form notification. Nothing goes to Kit or Salesforce.
     Beta products (Olivia, 2026-12-08): CLARITY Method CRM Setup and CLARITY Method TimeBack only.
-    Descriptions are the approved course wording from the start site (course card and TimeBack product description).
-    To add or remove a product: edit the <option> list below. The text under the dropdown
-    comes from each option's data-desc. Link straight to one product with ?product=<value of data-slug>:
+    The "Who it's for" / "When you finish" lines are Olivia's own wording (2026-12-08).
+    To add or remove a product: edit both the .bt-products block and the <option> list below.
+    Link straight to one product with ?product=<value of data-slug>:
     freethinkersconsulting.com/beta/?product=crm-setup  or  freethinkersconsulting.com/beta/?product=timeback
   -->
   <main class="ls-page">
@@ -88,13 +88,26 @@
             <label for="bt-company">Company name</label>
             <input id="bt-company" name="company" type="text" autocomplete="organization" required />
 
+            <!-- The two beta products: one line on who it's for, one on what you get by the end. -->
+            <div class="bt-products">
+              <div class="bt-product">
+                <p class="bt-product-name">CLARITY Method&trade; CRM Setup</p>
+                <p><strong>Who it&rsquo;s for:</strong> B2B owners who don&rsquo;t have a CRM yet, or are switching to a new one, and want to set up their CRM the right way.</p>
+                <p><strong>When you finish:</strong> You&rsquo;ve set up your CRM yourself, with a clean pipeline your team actually uses, and you can use AI to communicate with your CRM in natural language.</p>
+              </div>
+              <div class="bt-product">
+                <p class="bt-product-name">CLARITY Method&trade; TimeBack</p>
+                <p><strong>Who it&rsquo;s for:</strong> B2B owners who already have a CRM with real records in it and are frustrated with repetitive tasks.</p>
+                <p><strong>When you finish:</strong> Claude and a few simple automations handle the chasing, follow-ups, and reports, so you get your time back.</p>
+              </div>
+            </div>
+
             <label for="bt-product">Which product do you want to test?</label>
             <select id="bt-product" name="product" required>
               <option value="" disabled selected>Select one&hellip;</option>
-              <option data-slug="crm-setup" data-desc="Set up your CRM yourself, step by step, so your pipeline is clean and your team uses it.">CLARITY Method&trade; CRM Setup</option>
-              <option data-slug="timeback" data-desc="You already have a CRM. Now get your time back. A self-paced course where Claude and a few simple automations take over the chasing, the follow-ups and the reports.">CLARITY Method&trade; TimeBack</option>
+              <option data-slug="crm-setup">CLARITY Method&trade; CRM Setup</option>
+              <option data-slug="timeback">CLARITY Method&trade; TimeBack</option>
             </select>
-            <p class="bt-desc" id="bt-desc" aria-live="polite"></p>
 
             <!-- Honeypot, hidden from people -->
             <div class="ls-hp" aria-hidden="true">
@@ -131,7 +144,6 @@
     var email = document.getElementById("bt-email");
     var company = document.getElementById("bt-company");
     var product = document.getElementById("bt-product");
-    var desc = document.getElementById("bt-desc");
     var subject = document.getElementById("bt-subject");
     var btn = document.getElementById("ls-btn");
     var errorEl = document.getElementById("ls-error");
@@ -148,20 +160,13 @@
     // Arrived here after a no-JavaScript submit.
     if (params.get("sent") === "1") { showDone(""); return; }
 
-    function updateDesc() {
-      var opt = product.options[product.selectedIndex];
-      desc.textContent = (opt && opt.getAttribute("data-desc")) || "";
-    }
-    product.addEventListener("change", updateDesc);
-
-    // ?product=quoting picks that product for the visitor.
+    // ?product=timeback picks that product for the visitor.
     var wanted = (params.get("product") || "").toLowerCase();
     if (wanted) {
       for (var i = 0; i < product.options.length; i++) {
         if (product.options[i].getAttribute("data-slug") === wanted) { product.selectedIndex = i; break; }
       }
     }
-    updateDesc();
 
     function showError(msg) { errorEl.textContent = msg; }
 
