@@ -7,17 +7,32 @@
 .ls-form .bt-row label { margin-top: 0; }
 .ls-form .bt-row + label { margin-top: 16px; }
 
-.bt-desc {
-  margin: 10px 0 0;
-  padding: 10px 12px;
-  font-size: 13px;
-  line-height: 1.55;
-  color: var(--text-2);
+/* The two beta products, above the product question. */
+.bt-products {
+  display: grid;
+  gap: 10px;
+  margin-top: 22px;
+}
+.bt-product {
+  padding: 12px 14px;
   background: rgba(108, 77, 255, 0.10);
   border: 1px solid rgba(108, 77, 255, 0.28);
   border-radius: 10px;
 }
-.bt-desc:empty { display: none; }
+.ls-card .bt-product p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-2);
+}
+.ls-card .bt-product strong { font-weight: 600; color: var(--text-1); }
+.ls-card .bt-product .bt-product-name {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-1);
+}
+.ls-form .bt-products + label { margin-top: 18px; }
 
 .ls-form .ls-btn { margin-top: 22px; }
 
