@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JH1Y4WZPBW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-JH1Y4WZPBW');
+  </script>
+  <script src="/js/meta-pixel.js" async></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join the Beta | Free Thinkers Consulting</title>
+  <meta name="description" content="Be one of the first to try our newest products. Pick a product and we'll reach out with next steps." />
+  <meta property="og:title" content="Join the Beta | Free Thinkers Consulting" />
+  <meta property="og:description" content="Be one of the first to try our newest products. Pick a product and we'll reach out with next steps." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://freethinkersconsulting.com/beta/" />
+  <meta property="og:site_name" content="Free Thinkers Consulting" />
+  <meta property="og:image" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
+  <meta property="og:image:secure_url" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
+  <meta property="og:image:width" content="2400" />
+  <meta property="og:image:height" content="1260" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Free Thinkers Consulting" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Join the Beta | Free Thinkers Consulting" />
+  <meta name="twitter:description" content="Be one of the first to try our newest products. Pick a product and we'll reach out with next steps." />
+  <meta name="twitter:image" content="https://freethinkersconsulting.com/assets/og/ftc-logomark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css?v=17" />
+  <link rel="stylesheet" href="/css/updates.css?v=1" />
+  <link rel="stylesheet" href="/css/beta.css?v=1" />
+  <link rel="canonical" href="https://freethinkersconsulting.com/beta/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body>
+  <!--
+    Beta tester signup. Standalone page like /updates (no menu or shared footer).
+    Each signup is saved by Netlify Forms (form name "beta-signup") and emailed to Olivia
+    through a Netlify form notification. Nothing goes to Kit or Salesforce.
+    To add or remove a product: edit the <option> list below. The text under the dropdown
+    comes from each option's data-desc. Link straight to one product with ?product=<value of data-slug>,
+    for example freethinkersconsulting.com/beta/?product=quoting
+  -->
+  <main class="ls-page">
+    <div class="ls-wrap">
+      <a class="ls-logo" href="/" aria-label="Free Thinkers Consulting home">
+        <img src="/assets/image.png" alt="Free Thinkers Consulting" height="46" />
+      </a>
+
+      <div class="ls-card">
+        <div id="ls-signup">
+          <div class="ls-head">
+            <span class="ls-eyebrow">Beta Program</span>
+            <h1>Join the Beta</h1>
+            <p class="ls-sub">Be one of the first to try our newest products. Pick the one you want to test and we&rsquo;ll reach out with next steps.</p>
+          </div>
+
+          <form class="ls-form" id="ls-form" name="beta-signup" method="POST" action="/beta/?sent=1"
+                data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="beta-signup" />
+            <input type="hidden" name="subject" id="bt-subject" data-remove-prefix value="New beta signup" />
+
+            <div class="bt-row">
+              <div>
+                <label for="bt-first">First name</label>
+                <input id="bt-first" name="first_name" type="text" autocomplete="given-name" required />
+              </div>
+              <div>
+                <label for="bt-last">Last name</label>
+                <input id="bt-last" name="last_name" type="text" autocomplete="family-name" required />
+              </div>
+            </div>
+
+            <label for="bt-email">Email</label>
+            <input id="bt-email" name="email" type="email" autocomplete="email" required />
+
+            <label for="bt-company">Company name</label>
+            <input id="bt-company" name="company" type="text" autocomplete="organization" required />
+
+            <label for="bt-product">Which product do you want to test?</label>
+            <select id="bt-product" name="product" required>
+              <option value="" disabled selected>Select one&hellip;</option>
+              <option data-slug="diy-crm" data-desc="A guided path to set up and run your CRM yourself, with templates, playbooks, and expert checkpoints.">DIY CRM</option>
+              <option data-slug="ai-readiness" data-desc="We check your CRM's data, security, and processes, then give you a clear plan to use AI safely.">AI Readiness</option>
+              <option data-slug="revenue-leakage" data-desc="Find the lost and at-risk revenue hiding in your CRM data, like missed renewals, pricing gaps, and broken hand-offs.">Revenue Leakage Audit</option>
+              <option data-slug="quoting" data-desc="Build accurate quotes and on-brand proposals right inside Salesforce.">Quoting &amp; Proposal Engine</option>
+              <option data-slug="crm-audit" data-desc="A senior architect reviews your whole CRM and gives you scored findings and a fix-first plan.">CRM Audit</option>
+              <option data-slug="scorecard" data-desc="Answer 20 quick questions about your CRM and get a score out of 100 and the one risk to fix first.">CRM Health Scorecard</option>
+            </select>
+            <p class="bt-desc" id="bt-desc" aria-live="polite"></p>
+
+            <!-- Honeypot, hidden from people -->
+            <div class="ls-hp" aria-hidden="true">
+              <label for="bt-bot">Leave this empty</label>
+              <input id="bt-bot" name="bot-field" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <p class="ls-error" id="ls-error" role="alert"></p>
+
+            <button class="ls-btn" id="ls-btn" type="submit">Join the Beta &rarr;</button>
+          </form>
+        </div>
+
+        <div class="ls-done" id="ls-done" role="status" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+          <h1>You&rsquo;re on the beta list!</h1>
+          <p id="ls-done-text">Thanks. We&rsquo;ll reach out soon with next steps.</p>
+          <p class="ls-note">Keep an eye on your inbox, and check your Promotions or Spam folder too.</p>
+        </div>
+      </div>
+
+      <div class="ls-foot">
+        <div>Questions? <a href="mailto:hey@freethinkersconsulting.com">hey@freethinkersconsulting.com</a></div>
+        <div><a href="/privacy-policy/">Privacy</a></div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    var form = document.getElementById("ls-form");
+    var first = document.getElementById("bt-first");
+    var last = document.getElementById("bt-last");
+    var email = document.getElementById("bt-email");
+    var company = document.getElementById("bt-company");
+    var product = document.getElementById("bt-product");
+    var desc = document.getElementById("bt-desc");
+    var subject = document.getElementById("bt-subject");
+    var btn = document.getElementById("ls-btn");
+    var errorEl = document.getElementById("ls-error");
+    var params = new URLSearchParams(location.search);
+
+    function showDone(name) {
+      document.getElementById("ls-done-text").textContent =
+        (name ? "Thanks, " + name + ". " : "Thanks. ") + "We’ll reach out soon with next steps.";
+      document.getElementById("ls-signup").hidden = true;
+      document.getElementById("ls-done").hidden = false;
+      window.scrollTo(0, 0);
+    }
+
+    // Arrived here after a no-JavaScript submit.
+    if (params.get("sent") === "1") { showDone(""); return; }
+
+    function updateDesc() {
+      var opt = product.options[product.selectedIndex];
+      desc.textContent = (opt && opt.getAttribute("data-desc")) || "";
+    }
+    product.addEventListener("change", updateDesc);
+
+    // ?product=quoting picks that product for the visitor.
+    var wanted = (params.get("product") || "").toLowerCase();
+    if (wanted) {
+      for (var i = 0; i < product.options.length; i++) {
+        if (product.options[i].getAttribute("data-slug") === wanted) { product.selectedIndex = i; break; }
+      }
+    }
+    updateDesc();
+
+    function showError(msg) { errorEl.textContent = msg; }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      showError("");
+      var f = first.value.trim(), l = last.value.trim(), m = email.value.trim(), c = company.value.trim();
+      if (!f || !l || !m || !c || !product.value) { showError("Please fill in every field."); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)) { showError("Please check your email address."); return; }
+
+      // Subject line of the email Olivia gets for this signup.
+      subject.value = "Beta signup: " + product.value + " (" + f + " " + l + ", " + c + ")";
+
+      btn.disabled = true;
+      btn.textContent = "Sending…";
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(form)).toString()
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error("bad status " + res.status);
+          if (window.fbq) window.fbq("track", "Lead", { content_name: "beta_signup", product: product.value });
+          if (window.gtag) window.gtag("event", "generate_lead", { form: "beta_signup", product: product.value });
+          showDone(f);
+        })
+        .catch(function () {
+          showError("Something went wrong. Please try again, or email hey@freethinkersconsulting.com.");
+          btn.disabled = false;
+          btn.innerHTML = "Join the Beta &rarr;";
+        });
+    });
+  })();
+  </script>
+</body>
+</html>

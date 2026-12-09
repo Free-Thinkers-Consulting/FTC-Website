@@ -1,0 +1,27 @@
+/* /beta: beta tester signup. Loaded after styles.css and updates.css (which holds the ls- card and form styles). */
+.bt-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.ls-form .bt-row label { margin-top: 0; }
+.ls-form .bt-row + label { margin-top: 16px; }
+
+.bt-desc {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-2);
+  background: rgba(108, 77, 255, 0.10);
+  border: 1px solid rgba(108, 77, 255, 0.28);
+  border-radius: 10px;
+}
+.bt-desc:empty { display: none; }
+
+.ls-form .ls-btn { margin-top: 22px; }
+
+@media (max-width: 420px) {
+  .bt-row { grid-template-columns: 1fr; gap: 0; }
+  .ls-form .bt-row div + div label { margin-top: 16px; }
+}
