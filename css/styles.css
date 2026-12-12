@@ -534,6 +534,8 @@ header, section, footer, .container { position: relative; z-index: 1; }
 /* ===== Article (blog post) ===== */
 .article { padding: 48px 0 84px; }
 .article-wrap { max-width: 760px; margin: 0 auto; }
+/* Keep article text off the screen edge; 816px = 760px text + the 28px side padding .container uses */
+@media (max-width: 816px) { .article > .article-wrap { padding: 0 28px; } }
 .article-hero { padding: 56px 0 36px; }
 .article-hero .meta { font-family: var(--font); font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; color: var(--purple-text); margin-bottom: 14px; font-weight: 600; }
 .article-hero h1 { font-size: clamp(2.1rem, 4vw, 3rem); }
