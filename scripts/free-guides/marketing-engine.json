@@ -1,0 +1,138 @@
+{
+  "slug": "marketing-engine",
+  "keyword": "ENGINE",
+  "order": 25,
+  "tag": "Behind the scenes",
+  "title_main": "How My Marketing",
+  "title_accent": "Engine Works",
+  "card_title": "How My Marketing Engine Works",
+  "card_desc": "I film once a week. Here's how my engine edits, posts, reads the numbers and plans next week, plus the tools behind it.",
+  "meta_title": "How My AI Marketing Engine Works: Film Once a Week, Post Every Day (Free Guide) | Olivia Porter",
+  "meta_description": "How I film once a week and post every day: my engine edits the videos, schedules them, ranks what worked and writes next week's scripts. The steps, the tools, and the waitlist.",
+  "sub": "I film once a week. The engine edits, posts, reads the numbers and plans what I film next.",
+  "checklist": false,
+  "intro": [
+    "People keep asking how I post every day while running a software company. This is the whole loop, step by step, and the tools behind it.",
+    "It took a lot of custom code to build, but the idea is simple. You can copy one piece of it this week."
+  ],
+  "sections": [
+    {
+      "label": "Step 1",
+      "title": "I film once a week",
+      "steps": [
+        {
+          "title": "30 minutes on my calendar",
+          "text": "Every Monday I have a filming block on my calendar. The scripts are already in the invite, written as full sentences so I can read them off a teleprompter."
+        },
+        {
+          "title": "Film on my phone",
+          "text": "I film on my phone, one video after another. I don't edit anything."
+        },
+        {
+          "title": "Drop the videos in one folder",
+          "text": "When I'm done, I drop the videos into one Google Drive folder. That's the last thing I do until review."
+        }
+      ]
+    },
+    {
+      "label": "Step 2",
+      "title": "The engine edits and posts",
+      "steps": [
+        {
+          "title": "It edits the way I trained it",
+          "text": "The engine picks up the new videos and edits them the way I like:",
+          "list": [
+            "Cuts the long pauses and the retakes",
+            "Adds captions, on-screen text and images",
+            "Puts the hook on the cover",
+            "Ends every video with a call to action"
+          ]
+        },
+        {
+          "title": "I change the rules once",
+          "text": "If I don't like something, I change the rule once and every video after that follows it."
+        },
+        {
+          "title": "I review the week on one page",
+          "text": "I get one review page for the week. I tick Looks good, or type what to change, and the fixed video comes back on the same page."
+        },
+        {
+          "title": "It schedules the week",
+          "text": "Approved videos get scheduled in Metricool for Instagram, Facebook and TikTok."
+        },
+        {
+          "title": "Comments get the free guide",
+          "text": "When someone comments the word from a video, ManyChat sends them a DM and Kit emails them the guide. That's probably how you got here."
+        }
+      ]
+    },
+    {
+      "label": "Step 3",
+      "title": "It reads the numbers and plans next week",
+      "steps": [
+        {
+          "title": "It ranks every video",
+          "text": "Every week it ranks every video by what matters most for my business: saves first, then shares, comments and how much of the video people watched. Views and likes count least."
+        },
+        {
+          "title": "It doubles down on what worked",
+          "text": "The winners come back. About 70% of next week is reposts of what worked, 20% is new versions of the winners, and 10% is brand new."
+        },
+        {
+          "title": "It writes next week's scripts",
+          "text": "Then it writes the hooks, scripts and calls to action for the new videos, plus the free guide for each one, and puts the scripts on my calendar for Monday."
+        },
+        {
+          "title": "Then I film again",
+          "text": "Film, edit, post, analyze, repeat."
+        }
+      ]
+    },
+    {
+      "label": "Under the hood",
+      "title": "The tools it runs on",
+      "steps": [
+        {
+          "title": "What I use",
+          "text": "You don't need all of these to start. Each one does one job:",
+          "list": [
+            "Google Drive: one folder for new videos, one for edited ones",
+            "Claude Code: runs the editing and the weekly planning, with custom code I wrote",
+            "Metricool: schedules the posts and pulls the numbers",
+            "ManyChat and Kit: send the free guide when someone comments",
+            "Google Calendar: my filming block and scripts every Monday"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "What's next",
+      "title": "Should I package it?",
+      "steps": [
+        {
+          "title": "You're on the waitlist",
+          "text": "If you commented ENGINE and gave me your email, you're on the waitlist. I haven't decided yet whether this becomes a tool, a course, or something I set up for you. What you tell me will decide it."
+        },
+        {
+          "title": "Tell me the hardest part",
+          "text": "Reply to my email and tell me the hardest part of posting for you: ideas, filming, editing, or finding the time. I read every reply."
+        },
+        {
+          "title": "Start with one piece",
+          "text": "You don't need the whole engine. Pick the step that eats the most of your time and automate just that one. Not sure which? Track one week first.",
+          "link": {
+            "href": "/free/where-did-my-week-go/",
+            "text": "Find out where your week goes"
+          }
+        }
+      ]
+    }
+  ],
+  "closing": "Film, edit, post, analyze, repeat. That's the whole engine.",
+  "offer": {
+    "label": "The CLARITY Method",
+    "headline": "Want your business running on systems, not memory?",
+    "card_headline": "Want your business running on systems too?",
+    "body": "CLARITY is my 30-day course for setting up your CRM the way a senior architect would, with AI (Claude or ChatGPT) helping along the way."
+  }
+}
