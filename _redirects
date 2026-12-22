@@ -11,3 +11,6 @@
 # Products not built yet (pages removed)
 /data-quality/*            /products/  302
 /change-impact-analyzer/*  /products/  302
+
+# Server code lives in the repo but should not be browsable
+/netlify/*                 /            301!

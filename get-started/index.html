@@ -1108,7 +1108,7 @@ box-shadow:0 20px 40px rgba(0,0,0,0.08);
 ">
 
 <form
-action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Da500000I9TVx"
+action="/api/lead"
 method="POST"
 style="margin:0;"
 id="ftcWebToLeadForm"
@@ -1230,7 +1230,7 @@ to { transform: rotate(360deg); }
 </style>
 
 <!-- SUBMIT LOGIC -->
-<script src="/js/lead-form-guard.js?v=1"></script>
+<script src="/js/lead-form-guard.js?v=2"></script>
 <script type="text/rocketlazyloadscript">
 document.getElementById("ftcWebToLeadForm").addEventListener("submit", function() {
 const btn = document.getElementById("submitButton");

@@ -66,13 +66,13 @@
             <p style="font-size:.92rem;color:var(--text-3);margin:0;">We'll email you the PDF right away.</p>
           </div>
           <!-- ============================================================
-               SALESFORCE WEB-TO-LEAD FORM (PDF download campaign)
-               action / oid / field names / retURL / Sequence__c are
-               unchanged from the live form so leads + the PDF automation
-               keep working. Only presentation is restyled.
+               LEAD FORM (PDF download campaign)
+               Posts to /api/lead (netlify/functions/lead.mjs), which checks for
+               bots and passes the lead to Salesforce. Field names, retURL,
+               lead_source and Sequence__c MUST stay unchanged so leads keep syncing.
                ============================================================ -->
           <form
-            action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Da500000I9TVx"
+            action="/api/lead"
             method="POST"
             id="ftcWebToLeadForm"
             class="sf-form"
@@ -178,7 +178,7 @@
     })();
   </script>
 
-  <script src="/js/lead-form-guard.js?v=1"></script>
+  <script src="/js/lead-form-guard.js?v=2"></script>
   <script>
     // Salesforce web-to-lead requires last_name + company; the live form
     // populates them from the email before submit. Preserve that behavior.

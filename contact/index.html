@@ -86,14 +86,13 @@
       </div>
       <div class="contact-form">
         <!-- ============================================================
-             SALESFORCE WEB-TO-LEAD FORM
-             Lifted verbatim from the live site. The action, orgId/oid,
-             retURL, lead_source and field names MUST stay unchanged so
-             leads keep syncing into Salesforce. Only presentation has
-             been adapted, no behavior change.
+             LEAD FORM
+             Posts to /api/lead (netlify/functions/lead.mjs), which checks for
+             bots and passes the lead to Salesforce. Field names, retURL,
+             lead_source MUST stay unchanged so leads keep syncing.
              ============================================================ -->
         <form
-          action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Da500000I9TVx"
+          action="/api/lead"
           method="POST"
           id="ftcWebToLeadForm"
           class="sf-form"
@@ -210,7 +209,7 @@
     </div>
   </footer>
 
-  <script src="/js/lead-form-guard.js?v=1"></script>
+  <script src="/js/lead-form-guard.js?v=2"></script>
   <script>
     (function () {
       document.getElementById("year").textContent = new Date().getFullYear();
