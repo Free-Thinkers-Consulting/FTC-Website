@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/styles.css?v=16" />
-  <link rel="stylesheet" href="/css/work-with-us.css?v=7" />
+  <link rel="stylesheet" href="/css/work-with-us.css?v=8" />
   <link rel="canonical" href="https://freethinkersconsulting.com/work-with-us/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -74,7 +74,9 @@
       <h1>Ways to Work With Us</h1>
       <p class="lead">Build a CRM your team uses, with AI running your pipeline. Pick how much help you want.</p>
       <nav class="wwu-jump" aria-label="On this page">
-        <a href="#small-business">Small Business</a>
+        <a href="#do-it-yourself">Do It Yourself</a>
+        <a href="#done-with-you">Done With You</a>
+        <a href="#done-for-you">Done For You</a>
         <a href="#enterprise">Enterprise</a>
       </nav>
     </div>
@@ -85,62 +87,101 @@
     <div class="container wwu-wide">
       <h2 class="section-title">Small Business</h2>
       <div class="wwu-levels">
-          <div class="wwu-level is-diy">
-            <div class="wwu-level-head">
-              <h3>Do It Yourself</h3>
-              <p><strong>You build it</strong> on your own.</p>
-            </div>
-            <article class="wwu-card" id="self-paced">
-              <h4>The CLARITY Method: <span class="wwu-nowrap">Self-Paced</span></h4>
-              <p class="wwu-price">$499</p>
+        <!-- One row per level. Cards in a row line up: who it's for, name, price, button, details. -->
+        <div class="wwu-level is-diy" id="do-it-yourself">
+          <div class="wwu-level-head">
+            <h3>Do It Yourself</h3>
+            <p><strong>You build it</strong> on your own.</p>
+          </div>
+          <div class="wwu-pair">
+            <article class="wwu-card" id="crm-setup">
+              <p class="wwu-who">No CRM yet?</p>
+              <h4>CLARITY Method&trade; <span class="wwu-nowrap">CRM Setup</span></h4>
+              <p class="wwu-price"><s><span class="wwu-sr">Regular price </span>$997</s> <span class="wwu-sr">Now </span>$499 <span>Founding price</span></p>
               <div class="wwu-action">
-                <a class="btn btn-primary" href="https://start.freethinkersconsulting.com/crm/course?utm_source=website&amp;utm_medium=offer-card&amp;utm_campaign=work-with-us">Start the course</a>
+                <a class="btn btn-primary" href="https://start.freethinkersconsulting.com/crm/course?utm_source=website&amp;utm_medium=offer-card&amp;utm_campaign=work-with-us">Start CRM Setup</a>
               </div>
-              <ul class="wwu-list">
-                <li>31 lessons with quizzes</li>
-                <li>Design your CRM first, then use AI to build it</li>
-                <li>Works with HubSpot, Salesforce, Pipedrive, Zoho CRM, GoHighLevel, and monday CRM</li>
-                <li>30-day money-back guarantee if you complete the course in 30 days and still can't see your pipeline</li>
-              </ul>
+              <dl class="wwu-facts">
+                <div><dt>Best for</dt><dd>You don't have a CRM, or you're switching to a new one.</dd></div>
+                <div><dt>You finish with</dt><dd>A clean pipeline your team uses, connected to AI.</dd></div>
+                <div><dt>What's inside</dt><dd>31 lessons with quizzes. Design your CRM first, then use AI to build it.</dd></div>
+                <div><dt>Works with</dt><dd>HubSpot, Salesforce, Pipedrive, Zoho CRM, GoHighLevel, and monday CRM.</dd></div>
+              </dl>
+            </article>
+            <article class="wwu-card" id="timeback">
+              <p class="wwu-who">Already have a CRM?</p>
+              <h4>CLARITY Method&trade; <span class="wwu-nowrap">TimeBack</span></h4>
+              <p class="wwu-price">$997 <span>Founding price</span></p>
+              <div class="wwu-action">
+                <a class="btn btn-primary" href="https://start.freethinkersconsulting.com/timeback/join?utm_source=website&amp;utm_medium=offer-card&amp;utm_campaign=work-with-us">Start TimeBack</a>
+              </div>
+              <dl class="wwu-facts">
+                <div><dt>Best for</dt><dd>You have a CRM with real records in it, and too much manual work.</dd></div>
+                <div><dt>You finish with</dt><dd>4 to 6 automations that handle follow-ups, reminders, and reports.</dd></div>
+                <div><dt>What's inside</dt><dd>27 lessons. Check your CRM's health, document how your business runs, clean up your data, then automate.</dd></div>
+                <div><dt>Works with</dt><dd>HubSpot, Salesforce, Pipedrive, Zoho CRM, GoHighLevel, monday CRM, and Attio. <a href="https://start.freethinkersconsulting.com/timeback/plans">Check your CRM plan</a></dd></div>
+              </dl>
             </article>
           </div>
-          <div class="wwu-level is-dwy">
-            <div class="wwu-level-head">
-              <h3>Done With You</h3>
-              <p>You build it. <strong>We guide you.</strong></p>
-            </div>
+          <p class="wwu-note">30-day money-back guarantee. <a href="#guarantee">See the details</a></p>
+        </div>
+
+        <div class="wwu-level is-dwy" id="done-with-you">
+          <div class="wwu-level-head">
+            <h3>Done With You</h3>
+            <p>You build it. <strong>We guide you.</strong></p>
+          </div>
+          <p class="wwu-intro">Pick either course. We meet for 1 hour a week for 4 weeks to check your work and answer questions.</p>
+          <div class="wwu-pair">
             <article class="wwu-card" id="group-sprint">
+              <p class="wwu-who">With other companies</p>
               <h4>Group Sprint</h4>
               <p class="wwu-price">$1,497</p>
               <div class="wwu-action">
                 <a class="btn btn-primary" href="https://start.freethinkersconsulting.com/crm/group-sprint?utm_source=website&amp;utm_medium=offer-card&amp;utm_campaign=work-with-us">Join the next group</a>
               </div>
               <ul class="wwu-list">
-                <li>30 days with 4 live group build calls, one each week</li>
+                <li>CRM Setup or TimeBack course included</li>
+                <li>4 live group calls, one each week</li>
                 <li>Max 20 people per group</li>
-                <li>Includes the full course, community, and <a href="/membership/">3 months of membership</a></li>
-                <li>Have a team? <a href="https://start.freethinkersconsulting.com/crm/private-sprint?utm_source=website&amp;utm_medium=offer-card&amp;utm_campaign=work-with-us">Take the Private Sprint</a>.</li>
+                <li>Community and <a href="/membership/">3 months of membership</a></li>
               </ul>
             </article>
-          </div>
-          <div class="wwu-level is-dfy">
-            <div class="wwu-level-head">
-              <h3>Done For You</h3>
-              <p><strong>We build it.</strong></p>
-            </div>
-            <article class="wwu-card" id="private-build">
-              <h4>Private Build</h4>
-              <p class="wwu-price">$10,000</p>
+            <article class="wwu-card" id="private-sprint">
+              <p class="wwu-who">Just your company</p>
+              <h4>Private Sprint</h4>
+              <p class="wwu-price">$4,997</p>
               <div class="wwu-action">
-                <a class="btn btn-primary" href="https://calendly.com/hey-freethinkersconsulting/15-minute-call?utm_source=website&amp;utm_medium=offer-card&amp;utm_campaign=work-with-us">Book a call</a>
+                <a class="btn btn-primary" href="https://start.freethinkersconsulting.com/crm/private-sprint?utm_source=website&amp;utm_medium=offer-card&amp;utm_campaign=work-with-us">Book a call</a>
               </div>
               <ul class="wwu-list">
-                <li>Our senior team builds your CRM and AI setup in about 4 weeks</li>
-                <li>For teams of 1 to 25 people with 1 sales pipeline</li>
-                <li>Includes data import, 3 AI workflows, dashboards, and team training</li>
+                <li>CRM Setup or TimeBack course included</li>
+                <li>4 private calls, one each week. Your whole team can join</li>
+                <li>A 90-minute training for your sales team</li>
+                <li><a href="/membership/">3 months of membership</a></li>
               </ul>
             </article>
           </div>
+        </div>
+
+        <div class="wwu-level is-dfy" id="done-for-you">
+          <div class="wwu-level-head">
+            <h3>Done For You</h3>
+            <p><strong>We build it.</strong></p>
+          </div>
+          <article class="wwu-card is-wide" id="private-build">
+            <div>
+              <h4>Private Build</h4>
+              <p class="wwu-price">$9,750</p>
+              <a class="btn btn-primary" href="https://calendly.com/hey-freethinkersconsulting/15-minute-call?utm_source=website&amp;utm_medium=offer-card&amp;utm_campaign=work-with-us">Book a call</a>
+            </div>
+            <ul class="wwu-list">
+              <li>Our senior team builds your CRM and AI setup in about 4 weeks</li>
+              <li>For teams of 1 to 25 people with 1 sales pipeline</li>
+              <li>Includes data import, 3 AI workflows, dashboards, and team training</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -171,6 +212,12 @@
       <h2 class="section-title">FAQ</h2>
       <div class="wwu-faq">
         <details>
+          <summary>Which course is right for me?</summary>
+          <p><strong>CRM Setup:</strong> You don't have a CRM yet, or you're switching to a new one.</p>
+          <p><strong>TimeBack:</strong> You already have a CRM with real records in it, and you want to automate the work you do by hand.</p>
+          <p>Still not sure? <a href="/contact/">Let's talk</a>.</p>
+        </details>
+        <details>
           <summary>Which CRMs do you work with?</summary>
           <p>Salesforce, HubSpot, Pipedrive, monday CRM, GoHighLevel, Attio, Zoho CRM, and Close. Most others connect through Zapier or N8N. We can help even if you're on spreadsheets. If you are unsure <a href="/contact/">let's talk</a>.</p>
         </details>
@@ -182,14 +229,21 @@
           <summary>Can I pay over time?</summary>
           <p>Yes. Klarna and Affirm are available at checkout.</p>
         </details>
-        <details>
+        <details id="guarantee">
           <summary>What if it doesn't work for me?</summary>
-          <p><strong>Self-Paced:</strong> Complete the course and set up your CRM with it within 30 days of purchase. If you still can't see your pipeline, email us at <a href="mailto:hey@freethinkersconsulting.com">hey@freethinkersconsulting.com</a> within those 30 days, show us what you set up, and we'll refund you in full.</p>
-          <p><strong>Group Sprint:</strong> Complete the course and attend all calls in 30 days from your first call, and if you don't have a working pipeline you can see in 30 days, email us at <a href="mailto:hey@freethinkersconsulting.com">hey@freethinkersconsulting.com</a> within those 30 days, show us what you set up, and we'll refund you in full.</p>
+          <p><strong>CRM Setup and TimeBack courses:</strong> Complete the course and set up your CRM with it within 30 days of purchase. If you still can't see your pipeline, email us at <a href="mailto:hey@freethinkersconsulting.com">hey@freethinkersconsulting.com</a> within those 30 days, show us what you set up, and we'll refund you in full.</p>
+          <p><strong>Group and Private Sprint:</strong> Complete the course and attend all calls in 30 days from your first call, and if you don't have a working pipeline you can see in 30 days, email us at <a href="mailto:hey@freethinkersconsulting.com">hey@freethinkersconsulting.com</a> within those 30 days, show us what you set up, and we'll refund you in full.</p>
         </details>
       </div>
     </div>
   </section>
+
+  <script>
+    // "See the details" opens the guarantee answer.
+    document.querySelector('a[href="#guarantee"]').addEventListener('click', function () {
+      document.getElementById('guarantee').open = true;
+    });
+  </script>
 
   <!-- ===== CTA ===== -->
   <section class="cta-band">
