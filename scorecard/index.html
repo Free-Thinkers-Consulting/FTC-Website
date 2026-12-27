@@ -436,12 +436,12 @@ footer{
 
 <footer>© Free Thinkers Consulting</footer>
 
-<script src="/js/lead-form-guard.js?v=1"></script>
+<script src="/js/lead-form-guard.js?v=2"></script>
 <script>
 /* ================= CONFIG ================= */
 const CONFIG = {
   sf: {
-    endpoint:  "https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8",
+    endpoint:  "/api/lead",
     oid:       "00Da500000I9TVx",
     retURL:    "https://freethinkersconsulting.com/thank-you/",
     leadSource:"Org Health Scorecard"     // keep stable; add once as a Lead Source picklist value
@@ -737,12 +737,12 @@ $("leadForm").addEventListener("submit",async e=>{
   });
   $("gateBtn").textContent="Opening your report…"; $("gateBtn").disabled=true;
   try{
-    await fetch(CONFIG.sf.endpoint,{
+    const sent = await fetch(CONFIG.sf.endpoint,{
       method:"POST",
-      mode:"no-cors",
-      headers:{ "Content-Type":"application/x-www-form-urlencoded" },
+      headers:{ "Content-Type":"application/x-www-form-urlencoded", "Accept":"application/json" },
       body: body.toString()
     });
+    if(!sent.ok) console.warn("Lead was not sent:", sent.status);
   }catch(err){ console.warn("Web-to-Lead submit failed:",err); }
   FTCLeadGuard.reset($("leadForm"));
   renderResults(r);
